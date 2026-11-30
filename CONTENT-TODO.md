@@ -44,8 +44,10 @@ content comes together. Update it as items get resolved or new ones show up.
       record, separate from this site's advocacy. Waiting on
       council-record-toolkit getting it onto its own server. Once it has a
       public URL, link it from the town hall page and the resources page.
-- [ ] **Resources page** Add a resources page similar to what
-      is currently located at https://defockauburnca.com/resources.html
+- [ ] **Resources page: next additions.** Built 2026-11-29. Still to add:
+      the Council Record surveillance page once it's hosted (see above),
+      and any of the group's own handouts once it's decided which are
+      ready to publish.
 
 ## Future: a CORA/CCJRA action tool
 

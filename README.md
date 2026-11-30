@@ -25,6 +25,7 @@ flock-101.html      explainer
 act.html            take-action page: calendar, meetings, comment scripts, contact tool
 join.html           working group signup (Google Form)
 town-hall.html      Dec 14 town hall landing page, filled from data/town-hall.json
+resources.html      curated links (data/resources.json) + daily news feed (data/news.json)
 CORA-CCJRA-REFERENCE.md  CORA/CCJRA content, held for a future action tool
 assets/css/         one stylesheet
 assets/js/site.js   page interactions (ticker, reveal, comment tabs, copy, signup)
@@ -37,6 +38,8 @@ data/*.content.json  campaign email templates + FAQs, one file per locale
 data/events.json     the events calendar, written by fetch-events.js
 data/comments.json   the public comment scripts, written by fetch-comments.js
 data/town-hall.json  town hall logistics, edited by hand (see below)
+data/resources.json  curated links on resources.html, edited by hand
+data/news.json       news feed, written daily by fetch-news.js from config/news.json
 scraper/             the scrapers, validation, and diff summary
 ```
 
@@ -62,7 +65,7 @@ runs list) to trigger it immediately instead of waiting for its schedule.
   city website can never blank out the contact list.
 - **`content.yml`** (daily, plus "Run workflow") pulls all five Google
   Sheets — templates, FAQs, events, public comment scripts, and the ticker — into
-  `data/`, and **commits directly to `main`** with no PR, since sheet edits
+  `data/`, refreshes the news feed on the Resources page, and **commits directly to `main`** with no PR, since sheet edits
   are already reviewed by whoever owns the sheet. A fetch that comes back
   empty never overwrites existing data (see "Updating the sheet content"
   below); a genuine failure opens or updates a tracking issue instead.
@@ -170,6 +173,35 @@ To put the town hall in the ticker and on the Take Action calendar, add it as
 a row in the **Events** sheet with `featured` set to `TRUE` and the link set
 to `https://www.deflockmesacounty.org/town-hall.html`.
 
+## Updating the resources page
+
+`resources.html` has two halves.
+
+**The curated links** (Here at Home, Learn, Organize) come from
+`data/resources.json`. Each link has a `title`, a `from` (who published
+it), a `url` (a full `https://` link, or a page on this site such as
+`flock-101.html`) and a one-line `description`. They show in file order.
+Add, remove or reorder them there. The test suite checks the file on every
+push.
+
+**The news feed** is automatic. `scraper/fetch-news.js` runs daily in
+`content.yml`, searches Google News once per tab (Grand Junction & Mesa
+County, Colorado, Around the Country), and writes `data/news.json`. Nobody
+vets these, and the page says so. In `config/news.json`:
+
+- **To hide one story for good,** add part of its headline (or its link) to
+  `exclude`. It drops out on the next run (or run `npm run news`).
+- **Each tab's `query`** is a Google News search, and `maxAgeDays`/`max`
+  set how far back it looks and how many it shows.
+- **`match`** keeps a tab on topic. Google matches words anywhere in an
+  article, so a Syracuse story can mention Colorado. A story stays if its
+  headline names a place in `titlePattern` or its outlet is in `sources`,
+  and its headline doesn't match `notTitlePattern`. If a good local outlet
+  keeps getting dropped, add its name exactly as the feed shows it.
+
+A story appears once, under the first tab it fits. A feed that fails keeps
+its previous stories, so a Google hiccup never blanks the page.
+
 ## How the contact tool is embedded
 
 It was ported from the standalone `mesaContactTool` repo and lives on
@@ -217,6 +249,7 @@ npm run content               # pull the campaign Google Sheet into data/
 npm run events                # pull the events Google Sheet into data/events.json
 npm run comments              # pull the comments Google Sheet into data/comments.json
 npm run ticker                # pull the ticker Google Sheet into data/ticker.json
+npm run news                  # refresh the Resources news feed into data/news.json
 python3 -m http.server 8080  # then open http://localhost:8080/
 ```
 

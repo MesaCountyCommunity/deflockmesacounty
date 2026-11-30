@@ -1,0 +1,97 @@
+{
+  "_help": "Drives the automatic 'In the News' feed on resources.html (scraper/fetch-news.js, run daily by content.yml). To hide one article for good, add a piece of its headline or its link to 'exclude'. Searches use Google News syntax. 'match' narrows a section: an article stays if its headline matches titlePattern OR its outlet is in sources, and its headline does not match notTitlePattern (patterns are case-insensitive regular expressions).",
+  "sections": [
+    {
+      "id": "local",
+      "label": "Grand Junction & Mesa County",
+      "query": "(\"Grand Junction\" OR \"Mesa County\" OR Fruita OR Palisade) (Flock OR \"license plate\" OR ALPR OR \"Project NOLA\")",
+      "maxAgeDays": 365,
+      "max": 15,
+      "match": {
+        "titlePattern": "Grand Junction|\\bG\\.?J\\.?\\b|Mesa County|Fruita|Palisade|Clifton|Orchard Mesa|Western Slope|Western Colorado|GJPD|MCSO|Mesa",
+        "sources": [
+          "The Grand Junction Daily Sentinel",
+          "KKCO 11 News",
+          "KJCT",
+          "KJCT8",
+          "WesternSlopeNow.com",
+          "KREX",
+          "Business Times of Western Colorado",
+          "AnneLandmanBlog",
+          "Kool 107.9",
+          "KAFM"
+        ],
+        "notTitlePattern": "Gunnison|El Paso|Denver|Boulder|Greeley|Golden|Fort Collins|Longmont|Durango|Aurora|Pueblo|Montrose|Summit County|Littleton|Englewood|Fountain|Loveland|Colorado Springs|Glenwood|Aspen|Vail|Steamboat|Telluride"
+      }
+    },
+    {
+      "id": "colorado",
+      "label": "Colorado",
+      "query": "Colorado (\"Flock Safety\" OR \"Flock camera\" OR \"Flock cameras\" OR \"license plate reader\" OR \"license plate readers\" OR ALPR) when:30d",
+      "maxAgeDays": 30,
+      "max": 12,
+      "match": {
+        "titlePattern": "Colorado|Denver|Boulder|Greeley|Fountain|Summit County|Golden|Fort Collins|Longmont|Aurora|Durango|Littleton|Englewood|Gunnison|Pueblo|Loveland|Lakewood|Arvada|Westminster|Thornton|Broomfield|Louisville|Lafayette|Erie|Parker|Castle Rock|El Paso County|Douglas County|Jefferson County|Arapahoe|Larimer|Weld|Adams County|Steamboat|Vail|Aspen|Glenwood|Montrose|Delta County|Telluride|Salida|Canon City|Grand Junction|Mesa County|Western Slope",
+        "sources": [
+          "Denver7",
+          "The Denver Post",
+          "Denver Post",
+          "The Colorado Sun",
+          "Colorado Sun",
+          "Boulder Daily Camera",
+          "Daily Camera",
+          "Colorado Times Recorder",
+          "Greeley Tribune",
+          "North Forty News",
+          "SummitDaily.com",
+          "Summit Daily",
+          "Denver Gazette",
+          "KDVR",
+          "FOX31 Denver",
+          "KUNC",
+          "Colorado Public Radio",
+          "CPR News",
+          "9NEWS",
+          "9News",
+          "KRDO",
+          "Colorado Springs Gazette",
+          "The Gazette",
+          "Coloradoan",
+          "Littleton Independent",
+          "Colorado Politics",
+          "Westword",
+          "The Durango Herald",
+          "Durango Herald",
+          "Aspen Times",
+          "The Aspen Times",
+          "Vail Daily",
+          "Steamboat Pilot & Today",
+          "Pueblo Chieftain",
+          "Axios Denver",
+          "CBS Colorado",
+          "CBS News Colorado",
+          "Colorado Community Media",
+          "Longmont Times-Call",
+          "Loveland Reporter-Herald",
+          "Sky-Hi News",
+          "Post Independent",
+          "Glenwood Springs Post Independent",
+          "Montrose Daily Press",
+          "The Grand Junction Daily Sentinel",
+          "KKCO 11 News",
+          "KJCT",
+          "WesternSlopeNow.com",
+          "KREX"
+        ]
+      }
+    },
+    {
+      "id": "national",
+      "label": "Around the Country",
+      "query": "(\"Flock Safety\" OR \"Flock cameras\" OR \"license plate reader\" OR \"license plate readers\" OR ALPR) when:14d",
+      "maxAgeDays": 14,
+      "max": 15
+    }
+  ],
+  "exclude": []
+}

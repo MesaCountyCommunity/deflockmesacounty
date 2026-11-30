@@ -1,0 +1,128 @@
+{
+  "_help": "The curated sections of resources.html, edited by hand. Each section has a heading and a list of links. 'url' is a full https:// link, or a page on this site like \"flock-101.html\". 'from' is who published it. Put them in the order you want them shown. The news feed at the bottom is automatic (config/news.json).",
+  "sections": [
+    {
+      "id": "local",
+      "label": "// Here at Home",
+      "heading": "Grand Junction & Mesa County",
+      "items": [
+        {
+          "title": "Map of Known Cameras",
+          "from": "DeFlock",
+          "url": "https://maps.deflock.org/?lat=39.0506&lng=-108.5612&zoom=10.25",
+          "description": "A crowdsourced map of plate reader cameras, centered on Mesa County. Spot one that's missing? You can add it."
+        },
+        {
+          "title": "Town Hall: Monday, December 14",
+          "from": "DeFlock Mesa County",
+          "url": "town-hall.html",
+          "description": "In person at the Central Library and online, two days before City Council's public discussion on license plate readers."
+        },
+        {
+          "title": "City Sets Dec 16 Public Discussion",
+          "from": "City of Grand Junction",
+          "url": "https://www.gjcity.org/m/newsflash/home/detail/2323",
+          "description": "The City's announcement of the Dec 16 Council agenda item: a GJPD presentation, then residents speak to Council."
+        },
+        {
+          "title": "GJPD's License Plate Reader Page",
+          "from": "City of Grand Junction",
+          "url": "https://www.gjcity.org/1665/Automated-License-Plate-Readers",
+          "description": "The police department's own page on its plate readers, with a message from Chief Matt Smith."
+        },
+        {
+          "title": "GJPD Policy 423: License Plate Readers",
+          "from": "City of Grand Junction",
+          "url": "https://www.gjcity.org/DocumentCenter/View/18480/Automated_License_Plate_Readers__ALPR_-Policy-423---AC",
+          "description": "The department's written policy on who can use plate reader data, for what, and how long it's kept (PDF)."
+        },
+        {
+          "title": "All GJPD Policies",
+          "from": "City of Grand Junction",
+          "url": "https://www.gjcity.org/790/Police-Policies-and-Directives",
+          "description": "The full list of published police policies, including the video surveillance and drone policies."
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "label": "// Understand It",
+      "heading": "Learn",
+      "items": [
+        {
+          "title": "Flock 101",
+          "from": "DeFlock Mesa County",
+          "url": "flock-101.html",
+          "description": "Our plain-language explainer: what these cameras are, what they collect, and where the data goes."
+        },
+        {
+          "title": "Street-Level Surveillance: License Plate Readers",
+          "from": "Electronic Frontier Foundation",
+          "url": "https://sls.eff.org/technologies/automated-license-plate-readers-alprs",
+          "description": "EFF's field guide to how plate readers work, who uses them, and the risks."
+        },
+        {
+          "title": "Automatic License Plate Readers",
+          "from": "ACLU",
+          "url": "https://www.aclu.org/issues/privacy-technology/location-tracking/automatic-license-plate-readers",
+          "description": "The ACLU's reporting and advocacy on plate readers and location tracking."
+        },
+        {
+          "title": "Atlas of Surveillance",
+          "from": "Electronic Frontier Foundation",
+          "url": "https://atlasofsurveillance.org/",
+          "description": "A searchable database of the surveillance technology police agencies use, city by city."
+        },
+        {
+          "title": "Database of ALPR Abuse",
+          "from": "Institute for Justice",
+          "url": "https://ij.org/the-ij-database-of-alpr-abuse/",
+          "description": "A running list of documented cases where plate reader systems were misused."
+        }
+      ]
+    },
+    {
+      "id": "organize",
+      "label": "// Do Something",
+      "heading": "Organize",
+      "items": [
+        {
+          "title": "DeFlock",
+          "from": "deflock.me",
+          "url": "https://deflock.me/",
+          "description": "The national project behind the camera map, with resources for local groups."
+        },
+        {
+          "title": "Community Control Over Police Surveillance",
+          "from": "ACLU",
+          "url": "https://www.aclu.org/community-control-over-police-surveillance",
+          "description": "The ACLU's CCOPS campaign, the approach behind our second goal: no new surveillance tech without a public vote."
+        },
+        {
+          "title": "Surveillance Isn't Safety: A Comic About Organizing Against Flock",
+          "from": "Electronic Frontier Foundation",
+          "url": "https://www.eff.org/deeplinks/2026/11/surveillance-isnt-safety-comic-about-organizing-against-surveillance",
+          "description": "A short, shareable comic about organizing against Flock."
+        },
+        {
+          "title": "Voters Reject ALPRs at the Ballot Box",
+          "from": "Electronic Frontier Foundation",
+          "url": "https://www.eff.org/deeplinks/2026/11/voters-reject-alprs-and-surveillance-tech-ballot-box",
+          "description": "EFF on recent ballot measures where voters turned down plate readers and other surveillance tech."
+        },
+        {
+          "title": "Colorado Freedom of Information Coalition",
+          "from": "CFOIC",
+          "url": "https://coloradofoic.org/",
+          "description": "Help with Colorado open records requests (CORA and CCJRA): how to ask, and what to do when you're told no."
+        },
+        {
+          "title": "Take Action",
+          "from": "DeFlock Mesa County",
+          "url": "act.html",
+          "description": "Upcoming meetings, public comment scripts, and a tool to email your officials."
+        }
+      ]
+    }
+  ]
+}

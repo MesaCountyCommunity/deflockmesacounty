@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resources — DeFlock Mesa County</title>
+    <meta
+      name="description"
+      content="Guides, local documents, organizing toolkits, and the latest news on license plate readers and police surveillance, from Grand Junction to around the country."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DeFlock Mesa County" />
+    <meta property="og:title" content="Resources · DeFlock Mesa County" />
+    <meta
+      property="og:description"
+      content="Local documents, guides, organizing toolkits, and daily news on license plate readers and police surveillance."
+    />
+    <meta property="og:url" content="https://www.deflockmesacounty.org/resources.html" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="canonical" href="https://www.deflockmesacounty.org/resources.html" />
+    <link rel="icon" href="assets/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <nav class="site-nav">
+      <a class="nav-logo" href="index.html"><span>De</span>Flock Mesa County</a>
+      <ul class="nav-links">
+        <li><a class="nav-hot" href="town-hall.html">Town Hall</a></li>
+        <li><a href="flock-101.html">Flock 101 →</a></li>
+        <li><a href="index.html#locations">Camera Locations</a></li>
+        <li><a href="index.html#demands">Goals</a></li>
+        <li><a href="act.html">Take Action</a></li>
+        <li><a href="resources.html" aria-current="page">Resources</a></li>
+        <li><a href="join.html">Join</a></li>
+      </ul>
+    </nav>
+
+    <!-- ── TICKER ──────────────────────────────────────── -->
+    <section class="ticker-padding">
+    <!-- Filled in by assets/js/site.js from data/ticker.json — edit the
+         ticker Google Sheet, not this file. -->
+    <div class="ticker-wrap" aria-hidden="true">
+      <div class="ticker"></div>
+    </div>
+    </section>
+
+    <!-- ── HERO ────────────────────────────────────────── -->
+    <section class="hero res-hero">
+      <p class="hero-label">
+        <span>Mesa County, CO</span>
+      </p>
+      <h1>Know<br /><em>More.</em></h1>
+      <p class="hero-sub">
+        The City's own documents, guides from people who've studied these
+        systems, toolkits for organizing, and the latest news on license
+        plate readers, from Grand Junction to around the country.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#local">Here at Home</a>
+        <a class="btn btn-outline" href="#learn">Learn</a>
+        <a class="btn btn-outline" href="#organize">Organize</a>
+        <a class="btn btn-outline" href="#news">In the News</a>
+      </div>
+    </section>
+
+    <!--
+      Curated sections are built by assets/js/resources.js from
+      data/resources.json (edit that file to add or reorder links).
+      The news section comes from data/news.json, which
+      scraper/fetch-news.js refreshes daily.
+    -->
+    <div id="res-sections">
+      <noscript>
+        <section class="res-section"><p class="section-sub">This page needs JavaScript to show its links.</p></section>
+      </noscript>
+    </div>
+
+    <!-- ── NEWS ────────────────────────────────────────── -->
+    <section class="res-section res-news" id="news">
+      <p class="section-label">// Updated Daily</p>
+      <h2 class="section-heading">In the News.</h2>
+      <p class="section-sub">
+        Recent coverage of license plate readers and police surveillance,
+        collected automatically from Google News each day. We don't
+        hand-pick these, and a story being here doesn't mean we agree with
+        it. Headlines are the outlets' own.
+      </p>
+      <div class="res-tabs" role="tablist" aria-label="Choose where the news is from" id="res-tabs"></div>
+      <div id="res-news-list" class="res-news-list">
+        <p class="event-empty">Loading news…</p>
+      </div>
+      <p class="res-updated" id="res-updated" hidden></p>
+    </section>
+
+    <!-- ── ACTION ──────────────────────────────────────── -->
+    <section class="action">
+      <h2>Know Something<br />We Missed?</h2>
+      <p>
+        Found a good guide, a local document, or a story that should be
+        here? Tell us when you join the working group, or bring it to the
+        next meeting.
+      </p>
+      <div>
+        <a class="btn-white" href="join.html#signup">Join the Working Group</a>
+        <a class="btn-dark" href="act.html">Take Action</a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>DeFlock Mesa County</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <span>·</span>
+        <a href="flock-101.html">Flock 101</a>
+        <span>·</span>
+        <a href="https://deflock.me/" target="_blank" rel="noopener">deflock.me</a>
+      </div>
+    </footer>
+
+    <script src="assets/js/site.js"></script>
+    <script src="assets/js/resources.js"></script>
+  </body>
+</html>
