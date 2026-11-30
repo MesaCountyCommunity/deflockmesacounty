@@ -2124,3 +2124,374 @@ footer.site-footer p {
     flex: 1 1 0;
   }
 }
+
+/* ── TOWN HALL (town-hall.html) ────────────────────────── */
+
+.nav-links a.nav-hot {
+  color: var(--white);
+  background: var(--red);
+  padding: 4px 8px;
+}
+
+.nav-links a.nav-hot:hover {
+  color: var(--white);
+  background: #ef3b3b;
+}
+
+/* Homepage banner pointing at the town hall. site.js hides anything with
+   data-hide-after once that date has passed. */
+.announce {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 0.9rem;
+  align-self: flex-start;
+  max-width: 100%;
+  margin-bottom: 2rem;
+  padding: 0.8rem 1.1rem;
+  border: 1px solid var(--red);
+  border-left-width: 4px;
+  background: rgb(255 76 48 / 8%);
+  color: var(--white);
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.announce:hover {
+  background: rgb(255 76 48 / 16%);
+}
+
+.announce-tag {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.announce-text {
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.announce-text strong {
+  color: var(--red);
+}
+
+.th-hero {
+  min-height: 80vh;
+}
+
+.th-hero .hero-sub strong {
+  color: var(--white);
+}
+
+.th-status {
+  margin-top: 1.8rem;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.th-details,
+.th-updates {
+  padding: 6rem 5vw;
+  background: var(--dark);
+}
+
+.th-council {
+  padding: 6rem 5vw;
+  background: var(--black);
+}
+
+.th-card {
+  border: 1px solid var(--hairline);
+  border-left: 3px solid var(--red);
+  background: var(--black);
+  max-width: 960px;
+  margin-bottom: 3rem;
+}
+
+.th-council .th-card {
+  background: var(--dark);
+}
+
+.th-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1px;
+  background: var(--hairline);
+}
+
+.th-cell {
+  background: inherit;
+  background-color: var(--black);
+  padding: 1.5rem 1.6rem;
+}
+
+.th-council .th-cell {
+  background-color: var(--dark);
+}
+
+.th-cell-label {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 0.6rem;
+}
+
+.th-cell-main {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.5rem;
+  line-height: 1.1;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+}
+
+.th-cell-sub {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--dim);
+}
+
+.th-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  padding: 1.4rem 1.6rem;
+  border-top: 1px solid var(--hairline);
+}
+
+.th-actions:empty {
+  display: none;
+}
+
+.th-actions .btn {
+  padding: 12px 20px;
+}
+
+.th-inline,
+.th-link {
+  color: var(--red);
+  text-decoration: none;
+  border-bottom: 1px solid rgb(255 76 48 / 40%);
+}
+
+.th-inline:hover,
+.th-link:hover {
+  border-bottom-color: var(--red);
+}
+
+.th-link {
+  display: inline-block;
+  margin-top: 0.8rem;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.th-two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  max-width: 960px;
+}
+
+.th-subhead {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.6rem;
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+}
+
+.th-speakers {
+  display: grid;
+  gap: 1px;
+  background: var(--hairline);
+  border: 1px solid var(--hairline);
+}
+
+.th-speaker {
+  background: var(--black);
+  padding: 1.1rem 1.3rem;
+}
+
+.th-speaker-name {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.th-speaker-role {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: var(--gold);
+}
+
+.th-speaker-bio {
+  margin-top: 0.6rem;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--dim);
+}
+
+.th-program {
+  list-style: none;
+  counter-reset: th-program;
+  border-left: 1px solid var(--hairline);
+}
+
+.th-program li {
+  counter-increment: th-program;
+  position: relative;
+  padding: 0.55rem 0 0.55rem 2.6rem;
+  color: var(--dim);
+  line-height: 1.5;
+}
+
+.th-program li::before {
+  content: counter(th-program, decimal-leading-zero);
+  position: absolute;
+  left: 0.9rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--red);
+  top: 0.75rem;
+}
+
+.th-recording {
+  max-width: 960px;
+  margin-top: 3rem;
+  padding: 1.6rem;
+  border: 1px solid var(--hairline);
+  background: var(--black);
+}
+
+.th-recording-note {
+  color: var(--dim);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.th-quote {
+  max-width: 720px;
+  margin: 0 0 2.5rem;
+  padding: 0.4rem 0 0.4rem 1.4rem;
+  border-left: 3px solid var(--gold);
+  font-size: 1.08rem;
+  line-height: 1.7;
+  color: var(--white);
+}
+
+.th-quote cite {
+  display: block;
+  margin-top: 0.8rem;
+  font-style: normal;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+}
+
+.th-quote cite a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.th-quote cite a:hover {
+  color: var(--red);
+}
+
+.th-ways {
+  display: grid;
+  gap: 1px;
+  max-width: 960px;
+  background: var(--hairline);
+  border: 1px solid var(--hairline);
+}
+
+.th-way {
+  display: flex;
+  gap: 1.4rem;
+  padding: 1.6rem;
+  background: var(--dark);
+}
+
+.th-way-num {
+  flex-shrink: 0;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 2.4rem;
+  line-height: 1;
+  color: var(--red);
+  width: 2rem;
+}
+
+.th-way-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.th-way-desc {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--dim);
+  max-width: 640px;
+}
+
+.th-way-detail {
+  margin-top: 0.7rem;
+  color: var(--white);
+}
+
+.th-update-list {
+  list-style: none;
+  max-width: 720px;
+  border: 1px solid var(--hairline);
+}
+
+.th-update {
+  display: flex;
+  gap: 1.3rem;
+  align-items: baseline;
+  padding: 1rem 1.3rem;
+  line-height: 1.55;
+  color: var(--dim);
+}
+
+.th-update + .th-update {
+  border-top: 1px solid var(--hairline);
+}
+
+.th-update-date {
+  flex-shrink: 0;
+  width: 4rem;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--red);
+}
+
+.action button.btn-white {
+  border: 0;
+  cursor: pointer;
+}
+
+@media (width <= 560px) {
+  .th-way {
+    gap: 1rem;
+    padding: 1.3rem 1.1rem;
+  }
+
+  .th-update {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+}

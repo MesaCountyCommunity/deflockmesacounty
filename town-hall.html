@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Town Hall, Mon Dec 14 — DeFlock Mesa County</title>
+    <meta
+      name="description"
+      content="A community town hall on license plate readers and police cameras in Grand Junction, Monday, December 14, in person and online. Get ready for City Council's public discussion on Wednesday, December 16."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DeFlock Mesa County" />
+    <meta property="og:title" content="Town Hall on License Plate Readers · Mon, Dec 14" />
+    <meta
+      property="og:description"
+      content="In person and online. Learn what's happening in Grand Junction, then speak at City Council's public discussion on Wednesday, December 16."
+    />
+    <meta property="og:url" content="https://www.deflockmesacounty.org/town-hall.html" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="canonical" href="https://www.deflockmesacounty.org/town-hall.html" />
+    <link rel="icon" href="assets/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <nav class="site-nav">
+      <a class="nav-logo" href="index.html"><span>De</span>Flock Mesa County</a>
+      <ul class="nav-links">
+        <li><a class="nav-hot" href="town-hall.html" aria-current="page">Town Hall</a></li>
+        <li><a href="flock-101.html">Flock 101 →</a></li>
+        <li><a href="index.html#locations">Camera Locations</a></li>
+        <li><a href="index.html#demands">Goals</a></li>
+        <li><a href="act.html">Take Action</a></li>
+        <li><a href="join.html">Join</a></li>
+      </ul>
+    </nav>
+
+    <!-- ── TICKER ──────────────────────────────────────── -->
+    <section class="ticker-padding">
+    <!-- Filled in by assets/js/site.js from data/ticker.json — edit the
+         ticker Google Sheet, not this file. -->
+    <div class="ticker-wrap" aria-hidden="true">
+      <div class="ticker"></div>
+    </div>
+    </section>
+
+    <!--
+      Everything that changes (time, place, links, speakers, updates) comes
+      from data/town-hall.json via assets/js/town-hall.js. The copy below is
+      the part that doesn't change; if the script or the JSON fails to load,
+      the page still says when the two events are and what they are.
+    -->
+
+    <!-- ── HERO ────────────────────────────────────────── -->
+    <section class="hero th-hero">
+      <p class="hero-label">
+        <span>Town Hall</span>
+        <span>Mon, Dec 14</span>
+      </p>
+      <h1>Learn Monday.<br /><em>Speak Wednesday.</em></h1>
+      <p class="hero-sub">
+        On <strong>Wednesday, December 16</strong>, Grand Junction City Council
+        is holding a public discussion on automated license plate readers.
+        GJPD will present, and then residents get to speak directly to Council.
+        <br /><br />
+        Two days before, on <strong>Monday, December 14</strong>, join us in
+        person or online. Hear from a guest speaker, find out what's happening
+        in Grand Junction, ask your questions, and leave ready to be heard.
+      </p>
+      <p class="th-status" id="th-status" hidden></p>
+      <div class="hero-cta" id="th-hero-cta">
+        <a class="btn btn-primary" href="#details">Event Details ↓</a>
+        <a class="btn btn-outline" href="#council">About Dec 16 ↓</a>
+      </div>
+    </section>
+
+    <!-- ── DETAILS ─────────────────────────────────────── -->
+    <section class="th-details" id="details">
+      <p class="section-label">// Monday, December 14</p>
+      <h2 class="section-heading">The Town Hall.</h2>
+
+      <div class="th-card">
+        <div class="th-grid">
+          <div class="th-cell">
+            <p class="th-cell-label">When</p>
+            <p class="th-cell-main">Monday, December 14</p>
+            <p class="th-cell-sub" data-th="event-time">5:30 PM to 7:00 PM</p>
+          </div>
+          <div class="th-cell">
+            <p class="th-cell-label">In person</p>
+            <p class="th-cell-main" data-th="venue">Mesa County Libraries Central Library</p>
+            <p class="th-cell-sub" data-th="venue-sub">443 N 6th St, Grand Junction, CO 81501</p>
+          </div>
+          <div class="th-cell">
+            <p class="th-cell-label">Online</p>
+            <p class="th-cell-main" data-th="online">Link to be announced</p>
+            <p class="th-cell-sub" data-th="online-sub"></p>
+          </div>
+        </div>
+        <div class="th-actions" id="th-actions"></div>
+      </div>
+
+      <div class="th-two">
+        <div>
+          <h3 class="th-subhead">Who's Speaking</h3>
+          <div class="th-speakers" id="th-speakers">
+            <div class="th-speaker">
+              <p class="th-speaker-name">Guest speaker</p>
+              <p class="th-speaker-role">Joining online · to be announced</p>
+            </div>
+            <div class="th-speaker">
+              <p class="th-speaker-name">DeFlock Mesa County</p>
+              <p class="th-speaker-role">In person and online</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3 class="th-subhead">What to Expect</h3>
+          <ol class="th-program" id="th-program">
+            <li>Welcome</li>
+            <li>Guest speaker</li>
+            <li>What's happening in Grand Junction</li>
+            <li>Your questions, from the room and online</li>
+            <li>How to take part on December 16</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="th-recording" id="th-recording" hidden></div>
+    </section>
+
+    <!-- ── DEC 16 ──────────────────────────────────────── -->
+    <section class="th-council" id="council">
+      <p class="section-label">// Wednesday, December 16</p>
+      <h2 class="section-heading">Then Be<br /><em>In The Room.</em></h2>
+      <p class="section-sub">
+        The City announced a formal agenda item on license plate readers for
+        Council's December 16 meeting. In the City's words:
+      </p>
+      <blockquote class="th-quote">
+        “GJPD will provide a presentation on the technology, how it is used,
+        and the department's policies. Residents will have an opportunity to
+        share feedback, ask questions, and speak directly to City Council.
+        Councilmembers will also be able to ask questions of Police Chief
+        Smith.”
+        <cite>
+          <a href="https://www.gjcity.org/m/newsflash/home/detail/2323" target="_blank" rel="noopener"
+            >City of Grand Junction News Flash, Nov 17, 2026 ↗</a
+          >
+        </cite>
+      </blockquote>
+
+      <div class="th-card">
+        <div class="th-grid">
+          <div class="th-cell">
+            <p class="th-cell-label">When</p>
+            <p class="th-cell-main">Wednesday, December 16</p>
+            <p class="th-cell-sub" data-th="council-time">Time to be confirmed</p>
+          </div>
+          <div class="th-cell">
+            <p class="th-cell-label">Where</p>
+            <p class="th-cell-main" data-th="council-venue">City Hall Auditorium</p>
+            <p class="th-cell-sub" data-th="council-address">250 N 5th Street, Grand Junction</p>
+          </div>
+          <div class="th-cell">
+            <p class="th-cell-label">Can't be there?</p>
+            <p class="th-cell-main" data-th="council-watch">Watch online</p>
+            <p class="th-cell-sub" data-th="council-watch-sub">Link once the agenda is posted</p>
+          </div>
+        </div>
+        <div class="th-actions" id="th-council-actions"></div>
+      </div>
+
+      <h3 class="th-subhead">Three Ways to Take Part</h3>
+      <div class="th-ways">
+        <div class="th-way">
+          <div class="th-way-num">1</div>
+          <div>
+            <p class="th-way-title">Speak during public comment</p>
+            <p class="th-way-desc" data-th="speaker-note">
+              Residents can speak directly to Council after GJPD's
+              presentation. You don't need to be an expert. A minute or two
+              about why this matters to you counts.
+            </p>
+            <a class="th-link" href="act.html#comment">Get a public comment script →</a>
+          </div>
+        </div>
+        <div class="th-way">
+          <div class="th-way-num">2</div>
+          <div>
+            <p class="th-way-title">Send your question in advance</p>
+            <p class="th-way-desc">
+              At Council's Nov 16 workshop, the City Manager said questions
+              emailed in advance would be gathered and answered in GJPD's
+              presentation. That makes an advance question the most direct
+              way to get an answer from GJPD.
+            </p>
+            <p class="th-way-desc th-way-detail" data-th="questions-email">
+              Where to send it: to be announced. We'll post the address here
+              as soon as the City shares it.
+            </p>
+          </div>
+        </div>
+        <div class="th-way">
+          <div class="th-way-num">3</div>
+          <div>
+            <p class="th-way-title">Email Council</p>
+            <p class="th-way-desc">
+              Can't make it on the 16th? Write to your councilmembers
+              beforehand so your view is on the record either way.
+            </p>
+            <a class="th-link" href="act.html#contact">Email your officials →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── UPDATES ─────────────────────────────────────── -->
+    <section class="th-updates" id="updates">
+      <p class="section-label">// Latest</p>
+      <h2 class="section-heading">Updates.</h2>
+      <p class="section-sub">
+        We'll post details here as they're confirmed. Bookmark this page or
+        check back before the 14th.
+      </p>
+      <ul class="th-update-list" id="th-update-list">
+        <li class="th-update">
+          <span class="th-update-date">Nov 29</span>
+          <span>Set: Monday, December 14, 5:30 to 7:00 PM, at the Central Library (443 N 6th St) and online. Speakers and the online link are coming soon.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ── SHARE ───────────────────────────────────────── -->
+    <section class="action" id="share">
+      <h2>Bring<br />A Neighbor.</h2>
+      <p>
+        Council hears a room full of residents differently from a handful.
+        Send this page to one person who'd want to know.
+      </p>
+      <div>
+        <button type="button" class="btn-white" id="th-share">Share This Page</button>
+        <a class="btn-dark" href="join.html#signup">Join the Working Group</a>
+        <a class="btn-dark" href="flock-101.html">What Is Flock?</a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>DeFlock Mesa County</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <span>·</span>
+        <a href="act.html">Take Action</a>
+        <span>·</span>
+        <a href="https://deflock.me/" target="_blank" rel="noopener">deflock.me</a>
+      </div>
+    </footer>
+
+    <script src="assets/js/site.js"></script>
+    <script src="assets/js/town-hall.js"></script>
+  </body>
+</html>

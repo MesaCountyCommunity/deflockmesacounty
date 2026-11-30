@@ -1,0 +1,65 @@
+{
+  "_help": "Edit this file to update town-hall.html. Use null for anything not decided yet and the page shows 'To be announced'. Times are 24-hour Mountain Time, e.g. \"18:00\". phase is \"auto\" (switches by date) or one of upcoming / today / between / after. Newest update goes first. See README: 'Updating the town hall page'.",
+  "phase": "auto",
+  "event": {
+    "title": "Community Town Hall on License Plate Readers",
+    "date": "2026-12-14",
+    "start": "17:30",
+    "end": "19:00",
+    "inPerson": {
+      "venue": "Mesa County Libraries Central Library",
+      "address": "443 N 6th St, Grand Junction",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mesa+County+Libraries+Central+Library+443+N+6th+St+Grand+Junction+CO+81501",
+      "note": null
+    },
+    "online": {
+      "platform": null,
+      "joinUrl": null,
+      "dialIn": null,
+      "note": null
+    },
+    "rsvpUrl": null,
+    "questionsUrl": null,
+    "recordingUrl": null,
+    "recordingNote": null
+  },
+  "speakers": [
+    {
+      "name": null,
+      "role": "Guest speaker",
+      "attending": "online",
+      "bio": null
+    },
+    {
+      "name": null,
+      "role": "DeFlock Mesa County",
+      "attending": "in person and online",
+      "bio": "What's happening with police cameras in Grand Junction and Mesa County."
+    }
+  ],
+  "program": [
+    "Welcome",
+    "Guest speaker",
+    "What's happening in Grand Junction",
+    "Your questions, from the room and online",
+    "How to take part on December 16"
+  ],
+  "council": {
+    "date": "2026-12-16",
+    "start": "17:30",
+    "startConfirmed": false,
+    "venue": "City Hall Auditorium",
+    "address": "250 N 5th Street, Grand Junction",
+    "agendaUrl": null,
+    "watchUrl": null,
+    "questionsEmail": null,
+    "questionsDeadline": null,
+    "speakerNote": null
+  },
+  "updates": [
+    {
+      "date": "2026-11-29",
+      "text": "Set: Monday, December 14, 5:30 to 7:00 PM, at the Central Library (443 N 6th St) and online. Speakers and the online link are coming soon."
+    }
+  ]
+}

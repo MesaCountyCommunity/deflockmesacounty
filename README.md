@@ -24,6 +24,7 @@ index.html          campaign landing page
 flock-101.html      explainer
 act.html            take-action page: calendar, meetings, comment scripts, contact tool
 join.html           working group signup (Google Form)
+town-hall.html      Dec 14 town hall landing page, filled from data/town-hall.json
 CORA-CCJRA-REFERENCE.md  CORA/CCJRA content, held for a future action tool
 assets/css/         one stylesheet
 assets/js/site.js   page interactions (ticker, reveal, comment tabs, copy, signup)
@@ -35,6 +36,7 @@ data/*.contacts.json scraped government contacts, one file per locale
 data/*.content.json  campaign email templates + FAQs, one file per locale
 data/events.json     the events calendar, written by fetch-events.js
 data/comments.json   the public comment scripts, written by fetch-comments.js
+data/town-hall.json  town hall logistics, edited by hand (see below)
 scraper/             the scrapers, validation, and diff summary
 ```
 
@@ -131,6 +133,42 @@ To point one of these at a real sheet: **File → Share → Publish to web**,
 choose the tab, export as CSV, and paste the published URL into the matching
 key under `sheets` in `config/locales.json` (`templates`, `faqs`, `events`,
 `comments`, `ticker`).
+
+## Updating the town hall page
+
+`town-hall.html` (share it as **deflockmesacounty.org/town-hall**) gets
+everything that changes from `data/town-hall.json`: time, place, online
+link, RSVP and question forms, speakers, the program, Dec 16 details and the
+Updates list. Edit that file (the pencil icon on GitHub works fine, even from
+a phone), commit, and the live page updates within a minute or two. No
+sheet, no build.
+
+- **Unknown? Leave it `null`.** The page shows "to be announced" and keeps
+  any button for that link hidden until it's filled in.
+- **Times** are 24-hour Mountain Time in quotes: `"18:00"`, not `6pm`.
+- **Links** must be full URLs starting `https://`.
+- **Updates** go at the top of the `updates` list, newest first, each with a
+  `YYYY-MM-DD` date. This is the "we'll keep you posted" log people see.
+- **`phase`** is `"auto"`: before the 14th the page counts down, on the 14th
+  it leads with the join link, on the 15th and 16th it leads with Council,
+  and after the 16th it thanks people. Set it to `upcoming`, `today`,
+  `between` or `after` to force one.
+- **`council.startConfirmed`**: flip it to `true` once the Dec 16 agenda
+  confirms 5:30 PM, and fill in `questionsEmail` when the City says where
+  advance questions go.
+
+`test/town-hall.test.js` checks the file on every push, so a missing comma or
+a `6pm` shows up as a failed **test.yml** run. The page itself never breaks
+on a bad file. It falls back to its built-in text, which still gives both
+dates.
+
+The homepage banner and the red **Town Hall** nav link are plain HTML. The
+banner hides itself after Dec 16 (`data-hide-after` in `index.html`). Take the
+nav link out of the five pages by hand once it's no longer wanted.
+
+To put the town hall in the ticker and on the Take Action calendar, add it as
+a row in the **Events** sheet with `featured` set to `TRUE` and the link set
+to `https://www.deflockmesacounty.org/town-hall.html`.
 
 ## How the contact tool is embedded
 

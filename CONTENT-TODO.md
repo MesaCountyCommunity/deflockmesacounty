@@ -39,6 +39,11 @@ content comes together. Update it as items get resolved or new ones show up.
       can't slip through unnoticed — leave it in place until the items above
       are cleared, then delete it so nothing can silently reintroduce a
       placeholder.
+- [ ] **Link to the Council Record surveillance page** (Karl, 2026-11-29).
+      Decided: link to it, don't host it here. It's meant to be a neutral
+      record, separate from this site's advocacy. Waiting on
+      council-record-toolkit getting it onto its own server. Once it has a
+      public URL, link it from the town hall page and the resources page.
 - [ ] **Resources page** Add a resources page similar to what
       is currently located at https://defockauburnca.com/resources.html
 
