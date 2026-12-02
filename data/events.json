@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T04:05:11.010Z",
+  "fetchedAt": "2026-12-02T11:56:28.009Z",
   "events": [
     {
       "date": "2026-09-27",
@@ -35,6 +35,24 @@
       "location": "City Hall Auditorium, 250 N 5th Street",
       "description": "Also can watch online",
       "link": "https://grandjunctionco.portal.civicclerk.com/event/3825/files",
+      "featured": false
+    },
+    {
+      "date": "2026-12-14",
+      "time": "5:30 PM",
+      "title": "Town Hall on Surveillance",
+      "location": "Central Library & Online",
+      "description": "Hybrid Town Hall with guest speaker",
+      "link": "https://www.deflockmesacounty.org/town-hall.html",
+      "featured": true
+    },
+    {
+      "date": "2026-12-16",
+      "time": "5:30 PM",
+      "title": "GJ City Council Meeting",
+      "location": "250 N 5th Street & Virtually",
+      "description": "Surveillance on the Agenda",
+      "link": "https://grandjunctionco.portal.civicclerk.com/event/3829/files",
       "featured": false
     }
   ]
