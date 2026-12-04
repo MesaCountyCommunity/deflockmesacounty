@@ -2,12 +2,12 @@
   "_help": "Edit this file to update town-hall.html. Use null for anything not decided yet and the page shows 'To be announced'. Times are 24-hour Mountain Time, e.g. \"18:00\". phase is \"auto\" (switches by date) or one of upcoming / today / between / after. Newest update goes first. See README: 'Updating the town hall page'.",
   "phase": "auto",
   "event": {
-    "title": "Community Town Hall on License Plate Readers",
+    "title": "Community Town Hall on GJ's Mass Surveillance Network",
     "date": "2026-12-14",
-    "start": "17:30",
-    "end": "19:00",
+    "start": "18:00",
+    "end": "19:30",
     "inPerson": {
-      "venue": "Mesa County Libraries Central Library",
+      "venue": "Community Room @ Mesa County Libraries Central Library",
       "address": "443 N 6th St, Grand Junction",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mesa+County+Libraries+Central+Library+443+N+6th+St+Grand+Junction+CO+81501",
       "note": null
@@ -25,13 +25,13 @@
   },
   "speakers": [
     {
-      "name": null,
+      "name": "Edith Romero",
       "role": "Guest speaker",
       "attending": "online",
-      "bio": null
+      "bio": "Edith Romero is with Eye on Surveillance, a New Orleans coalition of residents and community groups working to stop the spread of government surveillance. The coalition helped pass the city's 2020 Surveillance and Data Protections Ordinance, which banned four surveillance technologies. Edith will talk about surveillance in general and about New Orleans' experience with Project NOLA, the private camera network where this kind of police surveillance began."
     },
     {
-      "name": null,
+      "name": "Quinn Miller",
       "role": "DeFlock Mesa County",
       "attending": "in person and online",
       "bio": "What's happening with police cameras in Grand Junction and Mesa County."
@@ -59,7 +59,7 @@
   "updates": [
     {
       "date": "2026-11-29",
-      "text": "Set: Monday, December 14, 5:30 to 7:00 PM, at the Central Library (443 N 6th St) and online. Speakers and the online link are coming soon."
+      "text": "Set: Monday, December 14, 6:00 to 7:30 PM, at the Central Library (443 N 6th St) and online."
     }
   ]
 }
