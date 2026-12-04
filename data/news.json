@@ -1,10 +1,16 @@
 {
-  "fetchedAt": "2026-12-03T16:00:26.220Z",
+  "fetchedAt": "2026-12-04T01:16:16.786Z",
   "sections": [
     {
       "id": "local",
       "label": "Grand Junction & Mesa County",
       "items": [
+        {
+          "title": "Meet the designer behind one of the three DNR State Park license plate finalists: “Palisade Head in Harmony”",
+          "source": "KEYC News Now",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRXdXTUU2YWxVLW02RTdOUDllbFdTUjNZNURyWlVaV0pNUlNibE5Bd1NtVEgyeXlyXzNmbXFhejhzek9pcmNOSWJZUE5SbDI0YThyenJlYXVuT2NBLXpwaTJFYW1yZmxCQWMzLUFwXzBuVlB3cGFabGYyYnM5NHNwblRheC1jZ19fUm4tb1JoSlFMTFV4N0ZmcEZPaU9LU2ZoTHlKVUZtU2o5NmtfYzlQQXF0SWRrUWVyNzZmeXVybHBTUdIB1gFBVV95cUxQX0dYVmtkaDF2RDVtOWtiSE95S2lHNUxQVEtKQ1MtVlNYeTgtNEhXYmNfSVNIM2JCRTVRQWwyUFFGd2hGT05qcUZJTEg3RjJnckVRRVRlcjBoY3JZdEZhVUd6eHpxUmF6UzdQeDdyREcxc1ZVb0M2S3R6WWFfMnA0YUpvc2tmQXp2SGlmcFZpYXgwMDdzYXZ3UnBDODhteU5DOTJEM2VRNnd5Zlg0YWdMNzhKRHVVdVB3dkJ1c2x2NWxPN241TkRSUXR6WlMyN2VjSnVtMW9n?oc=5",
+          "date": "2026-12-03"
+        },
         {
           "title": "City adjusts ALPR discussion plans, meeting scheduled Dec. 16",
           "source": "The Grand Junction Daily Sentinel",
@@ -37,7 +43,7 @@
         },
         {
           "title": "DeFlock Mesa County protests use of Flock cameras",
-          "source": "KJCT",
+          "source": "KJCT News 8",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdUMtSTJhRy11ZmYzVlNrc2Jsb1ZENzNCVHhFR3hZdlVuOEszRnZFUHc2SDBtaVpNbWl1TTBGTUdoeU1JLVBTeUtxbHlDS3FOLWxwb2QteUlKQi1YQ3N0OFZRTURCZWtUajc5Z2RYcVdpYUQ3emVsWlViYm1sTXE4RHJrdzI1eF93eHRMcQ?oc=5",
           "date": "2026-09-27"
         },
@@ -88,12 +94,6 @@
           "source": "The Grand Junction Daily Sentinel",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRHc1ZUs1NkJTN1RoUVgwcmRIMWk1ZkdxbGhSXy1PSmtFLXlSNG4xUFZRVllqQ1MxMFBPVE5XMEF4TllQaG1xMzg3NnlTQnRTQ3RUaGZoUTNyckZLZmlhOWZWZVd3UjllQjkxVTVSZ2JYRndXSDVCNzlMMWlFSlFzU3lQLV9FWFZ3aXV2WFUtcWVFY09NYkJaVjM2a010Ny03UFdSMEYwa3RpUk9MM1VHRXNxRHRHYlNRQnBhZjhSQXEyN0h1akRxZmptaUFiUGNaczhwTTJ0bHhUYWtrZ1p3TEYxVzfSAeoBQVVfeXFMTjdkeTRHY2tvYzg0MmU0MmJVMzNBcUJJNFlqOThOY0JKNk1wMVlpandRZ3pFUlg0MVdjc2wxOVdwMVRsclRsWm52LUxxQ3dJTEZJY0E4STBhaFJyUUNlZGd0enVad0dtWWNCRTVScm9DclVDMDlpNFhxUmNpMFdCem9VUUVkMzZleDRYY2xYR1dlUU53eUlGV2hRMW5IQTdqMndiQkJRdWo1NURzNTVjSUVnS25LRUlieThNWTdhTXN3VWRyU1k1N2NfM2NCeUV3SVZYNmJmREx3U3MwOHJnYk5vYVNqTkRrSl9B?oc=5",
           "date": "2026-03-28"
-        },
-        {
-          "title": "Mesa County’s new license plate readers spark privacy fears",
-          "source": "WesternSlopeNow.com",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNandOcFBzSWRrSXR1Uk1zVDFuMHNOS29sMjlrNElPc2hoN3BoQWQ5OTNwNUIxb0lkQUt2bnZBRGgwZ3dFd1VHZnlmZ1V4UEx4bjJGV2pSeDMxZnpsaXptSlRGM2xLV19oajFtVlFTV0IyaFY3OWp6OU1jRVExTVV3ZnJuVzFuTHVaTGwxNnlRXzhGc2V3cHcyT1NLX07SAaIBQVVfeXFMTTY3QVFFakxGN0FmaTlvQTd2amZrbkZhemRac0dLRmh1Qmg1U3NnYXF0SHJLcmMwU3N5NDdSTVNmTUxFUVA0Wm9sY1U2TTB2OExHakRmbHR4b1Q3emJKNUhMcXloclhydXNobWN4cHNLSk8xX1dNSVdMRWJKQ2VRclg4SmUwWEJNSDZDRi1lWlVpRGJNMmJObjI3Q05mTVNLRS1R?oc=5",
-          "date": "2026-02-06"
         }
       ]
     },
@@ -101,6 +101,12 @@
       "id": "colorado",
       "label": "Colorado",
       "items": [
+        {
+          "title": "Flock Safety cuts 28% of workforce, vows new safeguards amid ‘most challenging year’",
+          "source": "The Grand Junction Daily Sentinel",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVkprTVg2UFhPZl9fWHgwWXljYmh4bnF2VGlLd3BJSUJReWRXTmM5NjRnc1JpUl9WS2NDRDZOZl9jYmFlQmZHVWpqOWNjMjRLYzNBbFZHTC1kdjBUTm1pampVVVRlOUxKUkhZQnpIbTMwSVhCZGdPSHp0d1JQc19sRWVFT0d2REdqUVNhaU9qMUxsYzE5N0kyM3o2VFlvdjNPdU9QWnRlaGJobDN0Z3ZCb1lITVZqc0t5aFpnSWxRbDUwUEEtbjN3YXFZb044T21JYW9UZ2pQMmxiWGVOd053TDR3Sm1lQ3I0WTFhNTkycHpUVEt2UEZjbdIB_gFBVV95cUxPMHJIYlBBaHBDR0Q3QWQxejM2TWdGbjRrWW00bmF4Mk5aaHA1Ym9DWDd1LWhKWVBSQVlscjQ1dHVlM3BuSEo0cl9CaWpPckVsZmZqSFQ1MjAtWUlLMll3QjR6bnRrTFFJNWtMSTgxcTNaYjRyMC0zcmN3NERnelZDeFVtOFlDX3ZiQWY4OTdFS2pfbG1jWS0xVzllUGQwT1N5VF81NFBhU01LaHVfRUhCZGw4NHhCMDg3Z3d2RmRpZDJZZGVCZ05LbGxxTjhIVldSTWdvS09XVEJCcEtLWnNad0taSWN3ak5pUVR4TWNpaE1HV1doQXd0SmxkQ0JTUQ?oc=5",
+          "date": "2026-12-03"
+        },
         {
           "title": "Flock cuts 28% of staff as cities drop license plate readers",
           "source": "9News",
@@ -132,7 +138,7 @@
           "date": "2026-12-01"
         },
         {
-          "title": "Boulder appears open to ditching license plate readers entirely",
+          "title": "Boulder open to ditching license plate readers entirely",
           "source": "Axios",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa19iS0drRjIwNVpyM3JERDZld2tTaWpyUlJIaXc4V0Q4STByUThxRVpxYlZvODNjN28xVk5hUlZCTTNmeFoyb2F4UldqY202cV9la3UzdmczSnJsX2xpVzl1S1NKMkhUUUZNRUdSTGxfcmxzSS1nSnB5ZGhxZEJNUlpTc09DRjc2dGNSeE5ERjJ5UndvRm5Ja1NB?oc=5",
           "date": "2026-11-30"
@@ -166,12 +172,6 @@
           "source": "Denver7",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNenYzY2lYdEllcUR0UHhlQi1ubmE3QklVMU1DMEJCckl5bVlockRjR0hEMGdzSW4yU3Vfdnh0WlVFbDEzS0NnY3F2MlNLNm9nbzAxWDlTV0piMlhyRVg3dzc1emExR0FJQVZJblE0U0dPOUM0bjVxLXp6SWd5eThGS2xVWW5yNDM0aWh4Ml9lY2hPcmlRT2hxSllxd1ozQjJHcmJSV1ROOC1fT24tdVBQbWtzcW4?oc=5",
           "date": "2026-11-21"
-        },
-        {
-          "title": "In A First Under The Colorado Constitution, Court Holds that Flock's Warrantless Surveillance Dragnet Is Unconstitutional",
-          "source": "Yellow Scene Magazine",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVWV3cW9GYVBpb3EzRk16TW00cTFDQ3ZxYWhLUlBNcmFyT0k5cUs4OU1NMVVQdHhzdnloV0NOSll6c0E1a000VmN3RVB2d0pRemJrOXQxandvSGdDLW9yaHNJUVUzRUd1OXZwS3NzdE41Z09rS1hyY1YwMTJlSnNwYXlYeGpwejdSeGx4NVFwWjEwdjBJMzF1STQ5Z2VvOFEzLVRtaW40Q0hCZzF4NEkzeWNKcF9uSXJEdHhyRHhJU09fU1hjbFZaeDlPTjJObEFfeHVVZzE3a1ZXSGpnRlJkMGxfanNpd3ZSZEE4?oc=5",
-          "date": "2026-11-21"
         }
       ]
     },
@@ -183,6 +183,12 @@
           "title": "Flock in C-U: What’s the deal with automated license plate readers in Champaign County?",
           "source": "IPM Newsroom",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQby1KMUVJamIwTnd0ZVRXa1ZlM3pJUGJwZG5yVV9oSDBsUERwNjNOcW5XZ3lJT3dxak5QZGtELVg3YzR5QVFLS3p0aGs4eVlGbjNBeGtFbzZnSmhrMjhIenkxNDhEeEh3MG14cFEtRkswbUdueEFHYUR0QzdGNFpUMDVseXAyZ1BxX215U2xJNndpT09PTGRrVEZiaHRpZThqYmN4ZUZ6REd5cFNZcmc?oc=5",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Round Rock Police Department discontinues use of Flock Safety technology",
+          "source": "City of Round Rock (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQUtuNlFVZFNnckFiZV9ReHJzUlphdzhidURwSG5JbllQWDlqbnFpU0JxMHk4TXc3THhfVjlQNnVzSHpJRml3S002bW9yMkNYNkpCMWZiS2ZoUzk5LTZIWlRBY0tvRUlkNEh4RFN4NDNrMjF5RmlBUllGa1h5MW4tTEZHakVsSFRCdWQxRTJmbnBoZVc5ZVRpYUNxb2F2N25QeHBGai1qaHJOUXNJa2c?oc=5",
           "date": "2026-12-03"
         },
         {
@@ -198,6 +204,24 @@
           "date": "2026-12-03"
         },
         {
+          "title": "Round Rock police ending its partnership with Flock Safety",
+          "source": "KVUE",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeU1SWFR0cUozaE1vQS1WZjN6Wk9HN2VUUll2SWN3TXItSWZzSWpTNkpqQWJDTG5nWnlmYnZvM3RGRFYyZVNzQXhTNTZpNjU4eVA5VkM3U1ZGaXpyczJ5TVRiNmlHUzFjV1lURXRNdkxBRVowbW44a2c0Z1JiUVN3YVpFTm9ocUlMQUN5NEV6SHdqUFh2b0ZJQlR2RlZVcWJYSFhUUk9fTTc5bFN2U1BxMUszQ0RRTWtsTk5udWtBSjl2R2MyeHdSWmRJXzFZNDJzd0pr?oc=5",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Flock Safety to cut 28% of workforce as debate over cameras grow in Texas, U.S.",
+          "source": "Houston Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTE9temZPTXdGZVN3aDJNbWRGSjhpUEFxT3BiUVF1LUtiSUMzYWwwUjRBeUpKZFFIaHdocFZ6eXBQOWxtNDF1X0EwZ29Vei1WRk52aVhTdFBsVkE0WDVJY2F0U1ZmLWp3eEZHX21ZMnpsa1hqSUNYWWxOYjJfVDF0dVFWSXpSeFJYNVRIOTQxb1R1cEF0MVJ2dlRYQXB1cUkzXzEzM2J3?oc=5",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Apex council to review Flock policies as town weighs ALPR future",
+          "source": "WRAL",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY25BNThaaGNWdE9sU0IxdVUzLU1zSFBrdVVfaG5KcGRlNW1oZXljek1MZDhCTEt6RmVYWVBaR0ZhaE5UMUp5aXRkck43OUx0bDN1dS1qaF95YlRvaTVPRG5kR1lHenhCVHdwVTFLa0Z0emcyMHNMbFhQdkg0cEdZYmpPNU9yVkUzcEhQUGxMaHozT0VyX1BMSURNRzFsWEhWQTdfU2w1ZUw?oc=5",
+          "date": "2026-12-03"
+        },
+        {
           "title": "How Flock Cameras Could Hit Home Sales",
           "source": "Newsweek",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lUjlYd0xxVUFzVUlaM3hxS2pvSzBhRkNTUUlFeFhDQVNPYzVMWE1hU1UyWGJLZ0Nyd3FfU2dsWjd1M3A2UmNfczhtQ0VBWVhtQ19hMVVJR3RNQURacHJMM0NmUEN4QWpJZVRNam5UOVl2dGgyU09YOThoT2E?oc=5",
@@ -210,15 +234,27 @@
           "date": "2026-12-03"
         },
         {
+          "title": "From $8.4 billion valuation to mass layoffs: Flock Safety cuts 28% of staff",
+          "source": "The American Bazaar",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTE1lS2VNM2ZqenA2amstU3R4Qlp6MklZWkdBazdDUmR5cmFJWW04eVFqYUVlOE9PblJEYXNmZms0bm5RNjQtVnJUaGE1TG4zRXpxay1MZEw2cTRvbkZCa0pGeGdMMHF6dmVBQUhfWXluYXhPeFB1ckpiX0J6bE1LT29LUXZjR2tidEp4RDlleEIzaHVraDYzYnY4UXhCc1JmeFE4M0dzSXVhdl9KVnRBTmJJSkpUQ2c?oc=5",
+          "date": "2026-12-03"
+        },
+        {
           "title": "Flock Safety announces hundreds of layoffs amid 'most challenging' year",
           "source": "USA Today",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUngzV1hEcUFnSFpvdXgyRThfTnlFOHFPN0x0WXI5OUhKNTNSOVVZamNOS1BGak9YXzN2aE5pN0daUnU4RFRQeTNiMDRMekNEMFFZVlE1aW9VblBWM0F3Mm8yZWZVYy1kR1dQblQyTDZ2UkJ5X2VPR2NpS2g0R3M4anpVQWtZbGw0YVN6MlJ2Tm9zYkxGdV9hYWJtR2JidGxRa2lPYjBBNUtUUUJXb0daU3pVbnF3Ykw5dTFzNEFwVWFVYUE0RkpVZll1VXE1VHg3cDh4ME42cFd5b2VYNUV5M2FtNmRvcVU?oc=5",
           "date": "2026-12-03"
         },
         {
-          "title": "Flock Safety to cut 28% of workforce as debate over cameras grows in Texas, U.S.",
-          "source": "Houston Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTE9temZPTXdGZVN3aDJNbWRGSjhpUEFxT3BiUVF1LUtiSUMzYWwwUjRBeUpKZFFIaHdocFZ6eXBQOWxtNDF1X0EwZ29Vei1WRk52aVhTdFBsVkE0WDVJY2F0U1ZmLWp3eEZHX21ZMnpsa1hqSUNYWWxOYjJfVDF0dVFWSXpSeFJYNVRIOTQxb1R1cEF0MVJ2dlRYQXB1cUkzXzEzM2J3?oc=5",
+          "title": "Ohio police used Flock cameras to stalk exes, partners, community members: What can be done?",
+          "source": "Dayton Daily News",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQ3FLQXVaa2pTZEgyMVlrRVAzOHp5UUgxTUlHdnZZckYwVVM2MkNDMW9xNGJDQ0JrYzB2d2pPLXNKT0d2WERwZnU0c0VVWEJkdlJtcDRiTFlJMjdldDVleEgxX2xnc0ZMNm5ISWN0Wm1ncllINXdSYldNMTdDMUg1LU9IUlZsYzhpZ2RiUDNjemlqWUNPXzdmNld4NFE1RUhBRTNGNkQ5TUVYOHU1MVBzbUxVLTdzZFZzdl92b01Tb2lhSmFyMWRTalp1YV96dGpMdnJUbE5KTjE5UmZGazlEZllWdDhNeEdPZ2JNQ1BmcElvYmZVS2lZWFVqTFBmdkVfdXk1N1QtVQ?oc=5",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Irondale looks to create ‘guardrails’ for Flock cameras: ‘This is something that is feared’",
+          "source": "AL.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSGE2N192RzFDT01LVW9obVhRNGlFUVQ4QXRPLTVqZHRHUUxOWURYU2paNXhXb3JfYjFlT2VCbFB6blVtdktqUWFhUFdOUkllVGV1U3dud2NUTjNZQnBQNmQ3d2NsTm91X3Zxd3ZtcEc3RTNSVGUwV080VWRJQzRtYTlpV2FweDUzR3JmOWJ3VlhpV2VvUjZSYWRUZEdWcnpKdTJ1SEZZMjlLNDl3aXM1d285cnVObkZrb0pYcEhFb0VnRzRvQ1N5bnZrX2puMUk?oc=5",
           "date": "2026-12-03"
         },
         {
@@ -228,46 +264,10 @@
           "date": "2026-12-03"
         },
         {
-          "title": "Exclusive: Flock is laying off 28% of its staff",
-          "source": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EWkhoTkFMMjlWRVlzX25MSTdlWFZzY09rSGlSUHVlWEQ4VVRzbnh5RkhLcEtjdVpXYW4ybzhlWi1uc0hsbThUMXItTDRWTGFXTHRHVHhqSGVtZjlOWE9yMTBjYw?oc=5",
+          "title": "Flock Safety Hits Staff With Massive Layoffs After Public Turns Against Its Spy Cameras",
+          "source": "Futurism",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGt0NGZyaXZaZVBvSE0tUndJempNN1Z0cmZVenMxTVlvQlJpMjZsLUNlZjB2OGJGcGZrQ3cwdDU5c2kwVFBqcl9pWDgyOUZaN2IzNHRKV2R1a0tGbl8xWmtrb0NFYmNUeHZ3RXY1WDRsWFNGVnJuVDlIbkNBeGRhbTRCUE1tcVlwRTNlQVRTamhXajI0QVlR?oc=5",
           "date": "2026-12-03"
-        },
-        {
-          "title": "From $8.4 billion valuation to mass layoffs: Flock Safety cuts 28% of staff",
-          "source": "The American Bazaar",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTE1lS2VNM2ZqenA2amstU3R4Qlp6MklZWkdBazdDUmR5cmFJWW04eVFqYUVlOE9PblJEYXNmZms0bm5RNjQtVnJUaGE1TG4zRXpxay1MZEw2cTRvbkZCa0pGeGdMMHF6dmVBQUhfWXluYXhPeFB1ckpiX0J6bE1LT29LUXZjR2tidEp4RDlleEIzaHVraDYzYnY4UXhCc1JmeFE4M0dzSXVhdl9KVnRBTmJJSkpUQ2c?oc=5",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "House Lawmakers Push for Limits on License Plate Surveillance",
-          "source": "Legis1",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56R1U1V2ViUC0weHM3TW4yeWJselg5YWd1ZFhKR21jYm1MTGZRd1kwM0FQVVdMdWs1UGpCLTMtR0dlT2hKWTJpcXRwYWRPSFVRbGFiNm1PSTlMaDU0LWR3U2FmUkxzUzE5VXhDNUttT1JEQQ?oc=5",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Conroe to put Flock camera usage on May 1st ballot",
-          "source": "CW39 Houston",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0TnRma1pyc05ZV0NnM3c4RThLSTc4WHpnNkdxdjlobWhaTGpZenpGMHJfcmJhSVBzTTNvQUZTYjk4UC1LUGZRRXVGMHBXTjBEZGVpSXplend3UmozMlJSZWlMWXRzUmZwVThQVVdxX3RSNjlwc3R6R1Fn0gF_QVVfeXFMTXg2dDFVdk90VndzclJYbUJLYUZkYzVqRl8ya0RNS3dJTGdvdE4yOEhEMURDc2x3bGdhd2JGb0FwV1pQd1VMY2NKUXFOZTN2d0cyVlZzc1dLSVBHb0NLVVpLaVlid1YwU2NsM1pQOVU2TXZHUmx6cVdqNFBuQnQ2UQ?oc=5",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Flock cameras trigger nationwide backlash over privacy concerns, police abuse",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMFVMWW54ZUxmelNmNEx3QXlZZms0bFhzeFlwU1VHR204clFvdEhUUDdsV2J4cENJMVA4OFdZMElkUTdpdV9IQmE4S0tUOTR1VHI1czh1YXlmVWtDdV91ZUF4U3owMlREaDZSY0E3a0FaUnZ2YW9lUU83bjAwSlVNUDYzb0Zzd1RYZkR3V0NlclhGWkh3cnVCTUdxdXV2Vk9JREZLdDhXS1JveGvSAbABQVVfeXFMTVhrLWZGZlllMFZmdWdYOFk3RXB4Z2ExcVNaSDBKekwzMTc3czNKYU9OSWJOV3l5d0lWMUY3T1k4OE9WLWtLZmg1b3lwdkoxblFaSVVmN0RoMmxwN05RWUNpYUQ3TWZoS1Y0TVhwSlFTeU9OWUp0Vmg2MHJ5Ukp4SHNzMDNpZ0ZHbk1KTDZYR1V5c295ZWVUM1J5Q2pPbDNyaTZRRVVQaFkwcERFV3lsU3A?oc=5",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Surveillance Without Safeguards: Government Monitoring and the Constitution",
-          "source": "House Judiciary Committee Republicans | (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQemp6bWhrOFhvUWJmZWxkZzhoNV9vQUJsMGNqTzgwV0FCN1FUYzRPdEpjajlFZHFheTVWYjhibXEzMFd2dWNHLUE3T1FFUW11c2JwQ2hXbmtnMTlpNkxLaG5MVGZyTTR1a2ZXQ0NweUFabGhGZkEzV3VKblRJZW9vbHN5VmM0MDNFWmxrOHRWWWZ6a1praWtTUmxrZzVzblAtTVlQM0xOYlVxUDVuM2RvcjZWQnBtbV9OdHdXb2ZuRlRyN0sx?oc=5",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Why haven't Milwaukee leaders taken action on Flock cameras?",
-          "source": "WUWM",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb3VUU1EwTXVxblhISGlrbjZGc2ZWRmJTc0tmRW9ieVVFU0xTU01yYkhiSkpGQkdSV1BnN1dvdzZjZ09hUmNnXy1VYXFqdnpPaTJndnpKTmpKeTlIMWFybmtudHZRTFFBRmJiUjZ5YzB4OFJ6VEFXYWtDTEQybHczY0d3WXR6Zw?oc=5",
-          "date": "2026-12-02"
         }
       ]
     }
