@@ -2,7 +2,7 @@
   "name": "deflock-mesa-county",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": { "node": ">=24" },
   "scripts": {
     "test": "node --test",
     "scrape": "node scraper/scrape.js",
