@@ -150,17 +150,20 @@
       const bits = [];
       if (online.dialIn) bits.push(`Dial in: ${online.dialIn}`);
       if (online.note) bits.push(online.note);
-      if (!online.joinUrl) bits.unshift("Link coming soon");
+      if (online.youtubeId) bits.unshift("Watch right here on this page");
+      else if (!online.joinUrl) bits.unshift("Link coming soon");
       setText("online-sub", bits.join(" · "));
     }
 
     const actions = $("#th-actions");
     const done = phase === "between" || phase === "after";
     if (!done) {
-      if (online.joinUrl) {
+      if (online.youtubeId) {
+        actions.append(link(phase === "today" ? "Watch Live Now ↓" : "Watch Live ↓", "#watch", { cls: "btn btn-primary", external: false }));
+      } else if (online.joinUrl) {
         actions.append(link(phase === "today" ? "Join Online Now →" : "Join Online →", online.joinUrl, { cls: "btn btn-primary" }));
       }
-      if (ev.rsvpUrl) actions.append(link("RSVP →", ev.rsvpUrl, { cls: online.joinUrl ? "btn btn-outline" : "btn btn-primary" }));
+      if (ev.rsvpUrl) actions.append(link("RSVP →", ev.rsvpUrl, { cls: online.joinUrl || online.youtubeId ? "btn btn-outline" : "btn btn-primary" }));
       if (ev.questionsUrl) actions.append(link("Submit a Question", ev.questionsUrl));
 
       const where = [inPerson.venue, inPerson.address].filter(Boolean).join(", ");
@@ -181,6 +184,46 @@
       if (ev.recordingUrl) box.append(link("Watch the Recording →", ev.recordingUrl, { cls: "btn btn-primary" }));
       box.hidden = false;
     }
+  }
+
+  // The YouTube player under "What to Expect". The same video ID serves the
+  // live stream and, once it ends, the recording, so only the wording
+  // changes by phase. youtube-nocookie.com sets no tracking cookies until
+  // someone presses play.
+  function renderWatch(data, phase) {
+    const id = data.event.online?.youtubeId;
+    if (!id || !/^[\w-]{11}$/.test(id)) return;
+    const ev = data.event;
+    const live = phase === "upcoming" || phase === "today";
+
+    const box = $("#watch");
+    box.append(el("h3", "th-subhead", live ? "Watch Live" : "Watch the Recording"));
+
+    const frame = el("div", "th-watch-frame");
+    const iframe = document.createElement("iframe");
+    iframe.src = `https://www.youtube-nocookie.com/embed/${id}`;
+    iframe.title = live ? "Town hall live stream" : "Town hall recording";
+    iframe.loading = "lazy";
+    iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    iframe.referrerPolicy = "strict-origin-when-cross-origin";
+    iframe.allowFullscreen = true;
+    frame.append(iframe);
+    box.append(frame);
+
+    const watchUrl = `https://www.youtube.com/watch?v=${id}`;
+    const note = el("p", "th-watch-note");
+    if (phase === "upcoming") {
+      note.append(`The stream starts here ${ev.start ? `at ${fmtTime(ev.start)} ` : ""}on Monday, December 14. `);
+    } else if (phase === "today") {
+      note.append(`Live here ${ev.start ? `at ${fmtTime(ev.start)} ` : ""}tonight. `);
+    }
+    note.append(
+      live ? "To ask a question in the chat, " : "Or ",
+      link(live ? "open it on YouTube ↗" : "watch on YouTube ↗", watchUrl, { cls: "th-inline" }),
+      live ? "." : "",
+    );
+    box.append(note);
+    box.hidden = false;
   }
 
   function renderSpeakers(data) {
@@ -249,19 +292,22 @@
       status.textContent = n === 1 ? "Tomorrow" : `In ${n} days`;
     } else if (phase === "today") {
       status.textContent = ev.start ? `Today at ${fmtTime(ev.start)}` : "Today";
-      if (ev.online?.joinUrl) cta.prepend(link("Join Online Now →", ev.online.joinUrl, { cls: "btn btn-primary" }));
+      if (ev.online?.youtubeId) cta.prepend(link("Watch Live Now ↓", "#watch", { cls: "btn btn-primary", external: false }));
+      else if (ev.online?.joinUrl) cta.prepend(link("Join Online Now →", ev.online.joinUrl, { cls: "btn btn-primary" }));
     } else if (phase === "between") {
       status.textContent = daysUntil(data.council.date) === 0
         ? "The town hall is done. Council meets tonight."
         : "The town hall is done. Next: Council on Wednesday.";
       cta.replaceChildren(link("How to Take Part Wednesday ↓", "#council", { cls: "btn btn-primary", external: false }));
-      if (ev.recordingUrl) cta.append(link("Watch the Recording", ev.recordingUrl));
+      if (ev.online?.youtubeId) cta.append(link("Watch the Recording ↓", "#watch", { external: false }));
+      else if (ev.recordingUrl) cta.append(link("Watch the Recording", ev.recordingUrl));
       // Lead with what's next.
       $("#details").before($("#council"));
     } else if (phase === "after") {
       status.textContent = "Thank you to everyone who came out.";
       cta.replaceChildren(link("Join the Working Group →", "join.html#signup", { cls: "btn btn-primary", external: false }));
-      if (ev.recordingUrl) cta.append(link("Watch the Recording", ev.recordingUrl));
+      if (ev.online?.youtubeId) cta.append(link("Watch the Recording ↓", "#watch", { external: false }));
+      else if (ev.recordingUrl) cta.append(link("Watch the Recording", ev.recordingUrl));
     }
     status.hidden = !status.textContent;
   }
@@ -316,7 +362,7 @@
     }
     const phase = phaseFor(data);
     // Each section fails on its own, so one bad field can't blank the rest.
-    for (const render of [renderStatus, renderEvent, renderSpeakers, renderProgram, renderCouncil, renderUpdates]) {
+    for (const render of [renderStatus, renderEvent, renderWatch, renderSpeakers, renderProgram, renderCouncil, renderUpdates]) {
       try {
         render(data, phase);
       } catch (err) {

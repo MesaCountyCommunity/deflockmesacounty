@@ -1,5 +1,5 @@
 {
-  "_help": "Edit this file to update town-hall.html. Use null for anything not decided yet and the page shows 'To be announced'. Times are 24-hour Mountain Time, e.g. \"18:00\". phase is \"auto\" (switches by date) or one of upcoming / today / between / after. Newest update goes first. See README: 'Updating the town hall page'.",
+  "_help": "Edit this file to update town-hall.html. Use null for anything not decided yet and the page shows 'To be announced'. Times are 24-hour Mountain Time, e.g. \"18:00\". online.youtubeId is the 11-character video ID from the YouTube link (the part after v= or /live/); it puts the player on the page. phase is \"auto\" (switches by date) or one of upcoming / today / between / after. Newest update goes first. See README: 'Updating the town hall page'.",
   "phase": "auto",
   "event": {
     "title": "Community Town Hall on GJ's Mass Surveillance Network",
@@ -13,8 +13,9 @@
       "note": null
     },
     "online": {
-      "platform": null,
-      "joinUrl": null,
+      "platform": "YouTube",
+      "youtubeId": "e6M0A7hFiEY",
+      "joinUrl": "https://www.youtube.com/watch?v=e6M0A7hFiEY",
       "dialIn": null,
       "note": null
     },

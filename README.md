@@ -156,6 +156,11 @@ sheet, no build.
   it leads with the join link, on the 15th and 16th it leads with Council,
   and after the 16th it thanks people. Set it to `upcoming`, `today`,
   `between` or `after` to force one.
+- **Live stream:** put the YouTube video ID in `event.online.youtubeId`
+  (the 11 characters after `v=` or `/live/` in the link) and the player
+  appears under "What to Expect". It reads "Watch live" before and during
+  the event and "Watch the recording" afterwards; YouTube turns the same
+  video into the recording, so nothing needs changing. `null` hides it.
 - **`council.startConfirmed`**: flip it to `true` once the Dec 16 agenda
   confirms 5:30 PM, and fill in `questionsEmail` when the City says where
   advance questions go.

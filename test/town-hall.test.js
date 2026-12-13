@@ -50,6 +50,9 @@ test('town-hall.json: links are full URLs or null', () => {
   for (const [name, v] of Object.entries(urls)) {
     assert.ok(isUrlOrNull(v), `${name} must start with https:// (or be null)`);
   }
+  const yt = ev.online.youtubeId;
+  assert.ok(yt === undefined || yt === null || /^[\w-]{11}$/.test(yt),
+    'event.online.youtubeId must be the 11-character video ID (the part after v= or /live/ in the YouTube link), or null');
   const email = data.council.questionsEmail;
   assert.ok(email === null || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email), 'council.questionsEmail must be an email address or null');
 });
