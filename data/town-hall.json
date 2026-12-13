@@ -14,8 +14,8 @@
     },
     "online": {
       "platform": "YouTube",
-      "youtubeId": "e6M0A7hFiEY",
-      "joinUrl": "https://www.youtube.com/watch?v=e6M0A7hFiEY",
+      "youtubeId": null,
+      "joinUrl": null,
       "dialIn": null,
       "note": null
     },
