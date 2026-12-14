@@ -120,7 +120,13 @@
   // ── Phase ────────────────────────────────────────────────
   // upcoming: before the 14th · today: the 14th · between: 15th-16th ·
   // after: once Council has met. "phase" in the JSON overrides the date.
+  // ?phase=today (or upcoming/between/after) in the address bar previews a
+  // phase without editing the JSON. Only the viewer who adds it sees it.
+  const PHASES = ["upcoming", "today", "between", "after"];
+
   function phaseFor(data) {
+    const preview = new URLSearchParams(location.search).get("phase");
+    if (PHASES.includes(preview)) return preview;
     if (data.phase && data.phase !== "auto") return data.phase;
     const today = todayStr();
     if (today < data.event.date) return "upcoming";
@@ -224,6 +230,19 @@
     );
     box.append(note);
     box.hidden = false;
+
+    // Through the day of the event, put the player above everything so
+    // nobody has to scroll. Afterwards it stays under the program.
+    if (live) {
+      const top = el("section", "th-live-top");
+      top.id = "watch-top";
+      top.append(el("p", "section-label", phase === "today"
+        ? `// Live tonight${ev.start ? ` · ${fmtTime(ev.start)}` : ""}`
+        : `// Live Monday, Dec 14${ev.start ? ` · ${fmtTime(ev.start)}` : ""}`));
+      top.append(box);
+      $(".th-hero").before(top);
+      box.querySelector("iframe").loading = "eager";
+    }
   }
 
   function renderSpeakers(data) {

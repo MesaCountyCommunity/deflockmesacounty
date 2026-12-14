@@ -2381,6 +2381,34 @@ footer.site-footer p {
   scroll-margin-top: 5rem;
 }
 
+/* Above the hero, under the fixed nav (56px) and ticker (40px). The width
+   cap keeps the whole player on a laptop screen without scrolling. */
+.th-live-top {
+  --watch-w: min(960px, calc((100vh - 15rem) * 16 / 9));
+
+  padding: calc(96px + 1.5rem) 5vw 3rem;
+  background: var(--dark);
+  border-bottom: 1px solid var(--hairline);
+}
+
+body:has(.ticker-padding[hidden]) .th-live-top {
+  padding-top: 1.5rem;
+}
+
+.th-live-top .th-watch,
+.th-live-top .section-label {
+  max-width: var(--watch-w);
+  margin: 0 auto;
+}
+
+.th-live-top .section-label {
+  margin-bottom: 0.8rem;
+}
+
+.th-live-top .th-subhead {
+  display: none;
+}
+
 .th-watch-frame {
   position: relative;
   aspect-ratio: 16 / 9;
