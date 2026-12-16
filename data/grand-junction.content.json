@@ -1,15 +1,20 @@
 {
-  "fetchedAt": "2026-12-16T06:44:37.217Z",
+  "fetchedAt": "2026-12-16T09:26:22.332Z",
   "templates": [
     {
-      "title": "Public Conversation",
-      "subject": "We need a public conversation about Flock",
-      "message": "Hello,\n\nI am a resident of Mesa County and I am concerned about mass surveillance in my community. The proliferation of Flock and other ALPR cameras in the past few years has happened with no public communication or oversight. This is unacceptable for a surveillance system that has serious privacy concerns, has had many documented cases of abuse, and has no substantial evidence that it meaningfully prevents crime.\n\nI am calling for city council to have a public conversation on this issue. I have many unanswered questions about ALPRs, and this issue deserved to be put on the agenda.\n"
+      "title": "End the camera contracts",
+      "subject": "End Grand Junction's camera contracts",
+      "message": "Dear Council members,\n\nI live in Grand Junction, and I'm writing about the City's license plate readers and police cameras.\n\n[Why this matters to you, in a sentence or two.]\n\nSince 2021, the City has been billed about $571,000 for Flock, Motorola and Project NOLA cameras. In 2025, about 4,500 organizations ran searches that included our Flock cameras, Border Patrol among them. Access has since been cut back, but the police department made that decision, and it can change it again.\n\nI'm asking you to:\n1. End the Flock, Motorola and Project NOLA contracts and take the cameras down.\n2. Pass a privacy ordinance: a public hearing and vote before any new surveillance technology, warrants to search the data, and a yearly public report.\n3. Ban facial recognition.\n\nThank you."
     },
     {
-      "title": "Public Conversation 2",
-      "subject": "Put Flock on the Agenda",
-      "message": "To City Council,\n\nI am requesting that you schedule a public meeting to take place on Flock cameras and mass surveillance more generally. Recently a federal judge has ruled this system unconstitutional as it violates our 4th amendment rights. Please set a date for this discussion; I know many other concerned citizens of the county who agree with me on this issue.\n\nRegards,"
+      "title": "Questions for Council to answer",
+      "subject": "Questions about the City's police cameras",
+      "message": "Dear Council members,\n\nI live in Grand Junction, and I'd like these questions answered in public:\n\n1. Who has searched our camera data? Will the weekly audits required by police policy be made public?\n2. In 2025, Border Patrol and Homeland Security Investigations searched our Flock network. What stops that from happening again?\n3. Project NOLA says video from its cameras here is its property. Why doesn't the City own it?\n4. The City has been billed about $571,000 since 2021. What results can you show for it?\n\n[Why this matters to you, in a sentence or two.]\n\nI support ending the camera contracts, passing a privacy ordinance, and banning facial recognition.\n\nThank you."
+    },
+    {
+      "title": "In your own words",
+      "subject": "Police cameras in Grand Junction",
+      "message": "Dear Council members,\n\nI live in Grand Junction, and I'm writing about the City's license plate readers and police cameras.\n\n[Why this matters to you, in a sentence or two.]\n\nI'm asking you to end the camera contracts, pass a privacy ordinance that requires a public hearing and vote before any new surveillance technology, and ban facial recognition.\n\nThank you."
     }
   ],
   "faqs": [

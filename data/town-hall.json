@@ -48,16 +48,17 @@
   "council": {
     "date": "2026-12-16",
     "start": "17:30",
-    "startConfirmed": false,
+    "startConfirmed": true,
     "venue": "City Hall Auditorium",
     "address": "250 N 5th Street, Grand Junction",
-    "agendaUrl": null,
-    "watchUrl": null,
-    "questionsEmail": null,
-    "questionsDeadline": null,
+    "agendaUrl": "https://grandjunctionco.portal.civicclerk.com/event/3829/files",
     "speakerNote": null
   },
   "updates": [
+    {
+      "date": "2026-12-16",
+      "text": "Council meets tonight at 5:30 PM. You can comment in person or online; the steps for joining online are on this page."
+    },
     {
       "date": "2026-11-29",
       "text": "Set: Monday, December 14, 6:00 to 7:30 PM, at the Central Library (443 N 6th St) and online."

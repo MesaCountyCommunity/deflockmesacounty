@@ -60,18 +60,19 @@
     <!-- ── HERO ────────────────────────────────────────── -->
     <section class="hero th-hero">
       <p class="hero-label">
-        <span>Town Hall</span>
-        <span>Mon, Dec 14</span>
+        <span>City Council Meeting</span>
+        <span>Wed, Dec 16 · 5:30 PM</span>
       </p>
-      <h1>Learn Monday.<br /><em>Speak Wednesday.</em></h1>
-      <p class="hero-sub">
-        On <strong>Wednesday, December 16</strong>, Grand Junction City Council
-        is holding a public discussion on automated license plate readers.
-        GJPD will present, and then residents get to speak directly to Council.
+      <!-- town-hall.js swaps this for a thank-you after Dec 16. -->
+      <h1 id="th-headline">Speak Up<br /><em>Tonight.</em></h1>
+      <p class="hero-sub" id="th-intro">
+        Grand Junction City Council is holding a public discussion on license
+        plate readers tonight, <strong>Wednesday, December 16, at 5:30 PM</strong>.
+        GJPD will present, and then residents get to speak directly to Council,
+        in person or online.
         <br /><br />
-        Two days before, on <strong>Monday, December 14</strong>, join us in
-        person or online. Hear from a guest speaker, find out what's happening
-        in Grand Junction, ask your questions, and leave ready to be heard.
+        <strong>We're first on the agenda, so please be on time.</strong>
+        You don't have to stay for the rest of the meeting.
       </p>
       <p class="th-status" id="th-status" hidden></p>
       <div class="hero-cta" id="th-hero-cta">
@@ -141,7 +142,7 @@
     <!-- ── DEC 16 ──────────────────────────────────────── -->
     <section class="th-council" id="council">
       <p class="section-label">// Wednesday, December 16</p>
-      <h2 class="section-heading">Then Be<br /><em>In The Room.</em></h2>
+      <h2 class="section-heading">Be <em>There.</em></h2>
       <p class="section-sub">
         The City announced a formal agenda item on license plate readers for
         Council's December 16 meeting. In the City's words:
@@ -164,50 +165,106 @@
           <div class="th-cell">
             <p class="th-cell-label">When</p>
             <p class="th-cell-main">Wednesday, December 16</p>
-            <p class="th-cell-sub" data-th="council-time">Time to be confirmed</p>
+            <p class="th-cell-sub" data-th="council-time">5:30 PM</p>
+            <p class="th-cell-sub">First on the agenda, so be on time</p>
           </div>
           <div class="th-cell">
             <p class="th-cell-label">Where</p>
             <p class="th-cell-main" data-th="council-venue">City Hall Auditorium</p>
             <p class="th-cell-sub" data-th="council-address">250 N 5th Street, Grand Junction</p>
           </div>
-          <div class="th-cell">
+          <div class="th-cell" data-hide-after="2026-12-16">
             <p class="th-cell-label">Can't be there?</p>
-            <p class="th-cell-main" data-th="council-watch">Watch online</p>
-            <p class="th-cell-sub" data-th="council-watch-sub">Link once the agenda is posted</p>
+            <p class="th-cell-main">Join online</p>
+            <p class="th-cell-sub"><a class="th-inline" href="#online">You can comment from home. Here's how ↓</a></p>
           </div>
         </div>
         <div class="th-actions" id="th-council-actions"></div>
       </div>
 
-      <h3 class="th-subhead">Three Ways to Take Part</h3>
+      <!-- The City's registration link is different for every meeting, so
+           this block takes itself down after Dec 16 (site.js). -->
+      <div class="th-online" id="online" data-hide-after="2026-12-16">
+        <h3 class="th-subhead">How to Join and Comment Online</h3>
+        <div class="th-online-grid">
+          <div>
+            <ol class="th-steps">
+              <li>
+                <strong>Go to the City's registration page.</strong>
+                Use the button below.
+              </li>
+              <li>
+                <strong>Register.</strong> Enter your first name, last name and
+                email. They go to the City, which runs the webinar.
+              </li>
+              <li>
+                <strong>Open the link sent to your email.</strong> That's how
+                you get into the meeting. If you don't see it, check your spam
+                folder. Join a few minutes before 5:30 PM.
+              </li>
+              <li>
+                <strong>Raise your hand when it's time for public comment.</strong>
+                Click the hand icon. You'll be asked if you want to comment;
+                unmute yourself and speak.
+              </li>
+            </ol>
+            <a
+              class="btn btn-primary"
+              href="https://attendee.gotowebinar.com/register/1411796479687973208"
+              target="_blank"
+              rel="noopener"
+              >Register to Join Online ↗</a
+            >
+          </div>
+          <div>
+            <div class="th-watch-frame">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/Q28v72r3y-o"
+                title="GoTo Webinar Attendee Quick Start"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="encrypted-media; picture-in-picture; fullscreen"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <p class="th-watch-note">
+              <strong>Confused at any point?</strong> This short video from
+              GoTo, the webinar company, shows the whole process.
+              <a
+                class="th-inline"
+                href="https://link.gotowebinar.com/attendees"
+                target="_blank"
+                rel="noopener"
+                >More help on GoTo's site ↗</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="th-subhead">Ways to Take Part</h3>
       <div class="th-ways">
         <div class="th-way">
           <div class="th-way-num">1</div>
           <div>
-            <p class="th-way-title">Speak during public comment</p>
+            <p class="th-way-title">Speak in person</p>
             <p class="th-way-desc" data-th="speaker-note">
-              Residents can speak directly to Council after GJPD's
-              presentation. You don't need to be an expert. A minute or two
-              about why this matters to you counts.
+              Public comment comes after GJPD's presentation, so you can
+              respond to what you just heard. You don't need to be an expert.
+              A minute or two about why this matters to you counts.
             </p>
-            <a class="th-link" href="act.html#comment">Get a public comment script →</a>
+            <a class="th-link" href="act.html#comment">Ideas for what to say →</a>
           </div>
         </div>
         <div class="th-way">
           <div class="th-way-num">2</div>
           <div>
-            <p class="th-way-title">Send your question in advance</p>
+            <p class="th-way-title">Speak online</p>
             <p class="th-way-desc">
-              At Council's Nov 16 workshop, the City Manager said questions
-              emailed in advance would be gathered and answered in GJPD's
-              presentation. That makes an advance question the most direct
-              way to get an answer from GJPD.
+              Register for the City's webinar and raise your hand during public
+              comment.
             </p>
-            <p class="th-way-desc th-way-detail" data-th="questions-email">
-              Where to send it: to be announced. We'll post the address here
-              as soon as the City shares it.
-            </p>
+            <a class="th-link" href="#online" data-hide-after="2026-12-16">See the steps ↑</a>
           </div>
         </div>
         <div class="th-way">
@@ -215,10 +272,31 @@
           <div>
             <p class="th-way-title">Email Council</p>
             <p class="th-way-desc">
-              Can't make it on the 16th? Write to your councilmembers
-              beforehand so your view is on the record either way.
+              Write to your councilmembers any time, before or after the
+              meeting, whether or not you can be there.
             </p>
             <a class="th-link" href="act.html#contact">Email your officials →</a>
+          </div>
+        </div>
+        <!-- Last, so the numbering still works once it hides at noon. -->
+        <div class="th-way" data-hide-after="2026-12-16T11:59">
+          <div class="th-way-num">4</div>
+          <div>
+            <p class="th-way-title">By noon on Dec 16: voicemail or online form</p>
+            <p class="th-way-desc">
+              Leave the City a voicemail at
+              <a class="th-inline" href="tel:+19702441504">970-244-1504</a>, or
+              use the City's comment form and mention the police camera
+              presentation. Both close at <strong>noon</strong> on the day of
+              the meeting.
+            </p>
+            <a
+              class="th-link"
+              href="https://gjcity.seamlessdocs.com/f/citizencommentform"
+              target="_blank"
+              rel="noopener"
+              >Open the comment form ↗</a
+            >
           </div>
         </div>
       </div>
@@ -229,8 +307,7 @@
       <p class="section-label">// Latest</p>
       <h2 class="section-heading">Updates.</h2>
       <p class="section-sub">
-        We'll post details here as they're confirmed. Bookmark this page or
-        check back before the 14th.
+        The latest on the town hall and the December 16 Council meeting.
       </p>
       <ul class="th-update-list" id="th-update-list">
         <li class="th-update">

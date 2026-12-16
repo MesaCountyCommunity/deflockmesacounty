@@ -31,6 +31,7 @@ assets/css/         one stylesheet
 assets/js/site.js   page interactions (ticker, reveal, comment tabs, copy, signup)
 assets/js/contact-tool.js   the contact tool (act.html)
 assets/js/events.js the calendar renderer (act.html)
+assets/js/say.js    the "what to say" cards: picks, short version (act.html)
 assets/js/comments.js the comment-script renderer (act.html)
 config/locales.json the locale registry, maintained by hand
 data/*.contacts.json scraped government contacts, one file per locale
@@ -92,6 +93,14 @@ Notes that apply across all of them:
 - **Templates** and **FAQs** are two separate Google Sheets (each with its
   own published URL) that use the same `locale` column, which takes a locale
   id (`grand-junction`, `fruita`, `palisade`, `mesa-county`) or `all`.
+- **The Templates sheet is paused (2026-12-16).** It still held old emails, so
+  the pull skips it and keeps the templates in `data/*.content.json`. Once the
+  new rows are in the sheet, move the URL in `config/locales.json` from
+  `templatesPausedUntilSheetUpdated` back to `templates`.
+- **Public Comment is not shown on the site right now.** `act.html` uses fact
+  cards written straight into the page (`#comment`) instead of full scripts,
+  for Grand Junction only. The sheet, `comments.js` and the Commissioners
+  option are kept in case scripts come back.
 - **Public Comment** rows use `jurisdiction` (`gj`, `mesa`, or `all`) and
   `length` (`short`, `personal`, or `long`); an `all` row covers any
   jurisdiction without its own row for that length, including one added
@@ -161,9 +170,11 @@ sheet, no build.
   appears under "What to Expect". It reads "Watch live" before and during
   the event and "Watch the recording" afterwards; YouTube turns the same
   video into the recording, so nothing needs changing. `null` hides it.
-- **`council.startConfirmed`**: flip it to `true` once the Dec 16 agenda
-  confirms 5:30 PM, and fill in `questionsEmail` when the City says where
-  advance questions go.
+- **`council.startConfirmed`**: `true` once the agenda confirms the time.
+- **Joining Council online:** the steps, video and registration link are plain
+  HTML in `town-hall.html` (`#online`). The City's registration link changes
+  every meeting. That block hides itself after Dec 16, and the voicemail and
+  comment form option hides at noon that day.
 
 `test/town-hall.test.js` checks the file on every push, so a missing comma or
 a `6pm` shows up as a failed **test.yml** run. The page itself never breaks

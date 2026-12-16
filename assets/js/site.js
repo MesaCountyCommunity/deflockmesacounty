@@ -5,12 +5,15 @@
 // ── Time-limited content ─────────────────────────────────
 // Anything with data-hide-after="YYYY-MM-DD" (e.g. the town hall banner on
 // index.html) disappears the day after that date, so a stale announcement
-// can't linger if nobody remembers to take it down.
+// can't linger if nobody remembers to take it down. Add a time for a same-day
+// deadline: "2026-12-16T11:59" hides from noon on.
 {
   const d = new Date();
-  const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const pad = (n) => String(n).padStart(2, "0");
+  const now = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
   document.querySelectorAll("[data-hide-after]").forEach((el) => {
-    if (today > el.dataset.hideAfter) el.hidden = true;
+    const until = el.dataset.hideAfter;
+    if (now.slice(0, until.length) > until) el.hidden = true;
   });
 }
 

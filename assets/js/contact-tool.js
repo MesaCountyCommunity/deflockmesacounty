@@ -417,12 +417,19 @@ function showOutput() {
   notice.className = 'length-notice'; notice.hidden = true;
   notice.textContent = 'This message is long — some email apps cut off long links. Use the copy buttons below instead.';
 
+  // Templates mark the resident's own part with [brackets]; remind them
+  // while any are left, so nobody sends a draft with a blank in it.
+  const blanks = document.createElement('p');
+  blanks.className = 'length-notice'; blanks.hidden = true;
+  blanks.textContent = 'Before you send: replace the part in [brackets] with your own words, or delete it.';
+
   const emails = [...selectedEmails(locale)];
   const refreshSend = () => {
     const url = buildMailto(emails, subject.value, message.value);
     send.href = url;
     const tooLong = url.length > 1800;
     notice.hidden = !tooLong;
+    blanks.hidden = !/\[[^\]]+\]/.test(subject.value + message.value);
     manual.open = tooLong || manual.open;
   };
 
@@ -462,7 +469,7 @@ function showOutput() {
     salWrap,
     labeledField('Subject', subject),
     labeledField('Message', message),
-    send, notice, manual);
+    blanks, send, notice, manual);
   // Start on a random template so residents don't all send the same first one.
   pick.value = String(Math.floor(Math.random() * templates.length));
   applyTemplate();

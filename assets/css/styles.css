@@ -2713,3 +2713,268 @@ body:has(.ticker-padding[hidden]) .th-live-top {
   font-size: 0.7rem;
   color: var(--muted);
 }
+
+/* How to comment by webinar: steps beside the video (town-hall.html). */
+.th-online {
+  max-width: 960px;
+  margin: 0 0 3rem;
+  scroll-margin-top: 7rem;
+}
+
+.th-online-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.th-online .th-watch-note {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 700px) {
+  .th-online-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .th-online .th-watch-frame {
+    max-width: 260px;
+  }
+}
+
+.th-steps {
+  margin: 0 0 1.5rem;
+  padding-left: 1.4rem;
+  line-height: 1.6;
+  color: var(--dim);
+}
+
+.th-steps li {
+  margin-bottom: 0.9rem;
+  padding-left: 0.3rem;
+}
+
+.th-steps li::marker {
+  color: var(--red);
+  font-weight: 700;
+}
+
+.th-steps strong {
+  color: var(--white);
+}
+
+/* What to say: numbered steps with point cards in the middle (act.html). */
+.say-steps {
+  list-style: none;
+  counter-reset: say;
+  max-width: 1100px;
+}
+
+.say-step {
+  counter-increment: say;
+  position: relative;
+  padding: 0 0 2.4rem 4rem;
+}
+
+.say-step::before {
+  content: counter(say);
+  position: absolute;
+  top: -0.2rem;
+  left: 0;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 2.6rem;
+  line-height: 1;
+  color: var(--red);
+}
+
+.say-title {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+}
+
+.say-desc {
+  max-width: 620px;
+  line-height: 1.6;
+  color: var(--dim);
+}
+
+.point-cards {
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+  max-width: 680px;
+  margin-top: 1.2rem;
+}
+
+.point-card {
+  background: var(--dark);
+  border: 1px solid var(--hairline);
+  border-left: 3px solid var(--red);
+}
+
+.point-card.picked {
+  border-left-color: var(--gold);
+}
+
+.point-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1.2rem;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  line-height: 1.2;
+  text-transform: uppercase;
+  cursor: pointer;
+  list-style: none;
+}
+
+.point-title::-webkit-details-marker {
+  display: none;
+}
+
+.point-title::after {
+  content: "+";
+  color: var(--red);
+}
+
+details[open] > .point-title::after {
+  content: "−";
+}
+
+.picked .point-title::after {
+  content: "✓";
+  color: var(--gold);
+}
+
+.point-body {
+  padding: 0 1.2rem 1.2rem;
+}
+
+.point-fact {
+  line-height: 1.6;
+  color: var(--dim);
+  margin-bottom: 1rem;
+}
+
+/* A prompt to answer, not a line to read: bracketed, dashed, italic. */
+.point-ask {
+  padding: 0.9rem 1rem;
+  border: 1px dashed rgb(240 165 0 / 50%);
+  background: rgb(240 165 0 / 6%);
+  line-height: 1.5;
+}
+
+.point-ask strong {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.25rem;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.point-ask span {
+  font-style: italic;
+  color: var(--dim);
+}
+
+.point-use {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.8rem;
+  padding: 0.5rem 0;
+  font-weight: 600;
+  color: var(--gold);
+  cursor: pointer;
+}
+
+.point-use input {
+  width: 1.3rem;
+  height: 1.3rem;
+  accent-color: var(--gold);
+}
+
+.say-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.say-btn {
+  padding: 0.85rem 1.2rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: transparent;
+  border: 1px solid rgb(255 255 255 / 25%);
+  color: var(--white);
+  cursor: pointer;
+}
+
+.say-btn-main {
+  background: var(--red);
+  border-color: var(--red);
+}
+
+.say-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* The short version to read from while speaking: steps, picks and asks. */
+.speaking .section-sub,
+.speaking .say-desc,
+.speaking .point-use,
+.speaking .point-card:not(.picked) {
+  display: none;
+}
+
+.speaking .say-step {
+  padding-bottom: 1.2rem;
+}
+
+.speaking .point-fact {
+  color: var(--white);
+  font-size: 1.1rem;
+}
+
+.say-asks {
+  margin-top: 0.8rem;
+  padding-left: 1.2rem;
+  line-height: 1.8;
+  font-weight: 600;
+}
+
+.say-asks li::marker {
+  color: var(--red);
+}
+
+@media (max-width: 600px) {
+  .say-step {
+    padding-left: 2.2rem;
+  }
+
+  .say-step::before {
+    font-size: 2rem;
+    top: 0;
+  }
+
+  /* Cards use the full width of the screen. */
+  .point-cards,
+  .say-tools {
+    margin-left: -2.2rem;
+  }
+}

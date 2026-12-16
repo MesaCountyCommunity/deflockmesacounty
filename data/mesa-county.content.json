@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-12-16T06:44:37.217Z",
+  "fetchedAt": "2026-12-16T09:26:22.332Z",
   "templates": [
     {
-      "title": "Public Conversation",
-      "subject": "We need a public conversation about Flock",
-      "message": "Hello,\n\nI am a resident of Mesa County and I am concerned about mass surveillance in my community. The proliferation of Flock and other ALPR cameras in the past few years has happened with no public communication or oversight. This is unacceptable for a surveillance system that has serious privacy concerns, has had many documented cases of abuse, and has no substantial evidence that it meaningfully prevents crime.\n\nI am calling for city council to have a public conversation on this issue. I have many unanswered questions about ALPRs, and this issue deserved to be put on the agenda.\n"
+      "title": "End the Sheriff's camera contracts",
+      "subject": "End the Sheriff's plate reader and camera contracts",
+      "message": "Dear Commissioners,\n\nI live in Mesa County, and I'm writing about the Sheriff's Office's license plate readers and cameras.\n\n[Why this matters to you, in a sentence or two.]\n\nThe Sheriff's Office uses Motorola plate readers, some of them on patrol cars, along with Flock and Project NOLA cameras. Plate readers record every car that passes, not just suspects. The Sheriff's budget runs through this board.\n\nI'm asking you to:\n1. End the Sheriff's plate reader and camera contracts and take the cameras down.\n2. Pass a privacy ordinance: a public hearing and vote before any new surveillance technology, warrants to search the data, and a yearly public report.\n3. Ban facial recognition.\n\nThank you."
     },
     {
-      "title": "Public Conversation 2",
-      "subject": "Put Flock on the Agenda",
-      "message": "To City Council,\n\nI am requesting that you schedule a public meeting to take place on Flock cameras and mass surveillance more generally. Recently a federal judge has ruled this system unconstitutional as it violates our 4th amendment rights. Please set a date for this discussion; I know many other concerned citizens of the county who agree with me on this issue.\n\nRegards,"
+      "title": "In your own words",
+      "subject": "The Sheriff's cameras and plate readers",
+      "message": "Dear Commissioners,\n\nI live in Mesa County, and I'm writing about the Sheriff's Office's license plate readers and cameras.\n\n[Why this matters to you, in a sentence or two.]\n\nI'm asking you to end the camera contracts, pass a privacy ordinance that requires a public hearing and vote before any new surveillance technology, and ban facial recognition.\n\nThank you."
     }
   ],
   "faqs": []

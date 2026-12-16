@@ -1,15 +1,10 @@
 {
-  "fetchedAt": "2026-12-16T06:44:37.217Z",
+  "fetchedAt": "2026-12-16T09:26:22.332Z",
   "templates": [
     {
-      "title": "Public Conversation",
-      "subject": "We need a public conversation about Flock",
-      "message": "Hello,\n\nI am a resident of Mesa County and I am concerned about mass surveillance in my community. The proliferation of Flock and other ALPR cameras in the past few years has happened with no public communication or oversight. This is unacceptable for a surveillance system that has serious privacy concerns, has had many documented cases of abuse, and has no substantial evidence that it meaningfully prevents crime.\n\nI am calling for city council to have a public conversation on this issue. I have many unanswered questions about ALPRs, and this issue deserved to be put on the agenda.\n"
-    },
-    {
-      "title": "Public Conversation 2",
-      "subject": "Put Flock on the Agenda",
-      "message": "To City Council,\n\nI am requesting that you schedule a public meeting to take place on Flock cameras and mass surveillance more generally. Recently a federal judge has ruled this system unconstitutional as it violates our 4th amendment rights. Please set a date for this discussion; I know many other concerned citizens of the county who agree with me on this issue.\n\nRegards,"
+      "title": "Ask about cameras in Fruita",
+      "subject": "Does Fruita use license plate readers?",
+      "message": "Dear Mayor and Council members,\n\nI live in Fruita. Grand Junction police and the Mesa County Sheriff use license plate readers and cameras from Flock, Motorola and Project NOLA. In 2025, about 4,500 organizations ran searches that included Grand Junction's Flock cameras, Border Patrol among them. Access has since been cut back, but the police department made that decision, not elected officials.\n\n[Why this matters to you, in a sentence or two.]\n\nI'd like to know:\n1. Do Fruita police use, or have access to, any license plate readers or surveillance cameras?\n2. If so, what is the written policy? Who can search the data, and who checks?\n3. Will the City commit to a public hearing and vote before adopting any surveillance technology?\n\nI'd also ask you to ban facial recognition.\n\nThank you."
     }
   ],
   "faqs": []

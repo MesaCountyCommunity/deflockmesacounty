@@ -48,7 +48,7 @@
       <h1>Take<br /><em>Action.</em></h1>
       <p class="hero-sub">
         Surveillance only loses when people show up. Find the next event,
-        find out when your council or commissioners meet, get a script for
+        find out when your council or commissioners meet, get ideas for
         public comment, and email your officials directly if you can't make
         it in person.
       </p>
@@ -79,8 +79,7 @@
       <h2 class="section-heading">Be In The Room.</h2>
       <p class="section-sub">
         Public comment is where contracts get killed. We want someone from
-        DeFlock Mesa County at as many of these as possible — council
-        meetings, agenda/workshop sessions, all of it — even if all that
+        DeFlock Mesa County at as many of these as possible, even if all that
         happens is one person standing up during open comment to say we're
         here and we want the cameras gone. Showing up consistently is what
         makes an elected body start taking a campaign seriously.
@@ -92,10 +91,8 @@
             <a href="https://www.gjcity.org/m/faq?cat=33" target="_blank" rel="noopener">FAQs</a>
           </div>
           <p class="meeting-item-desc">
-            GJPD holds the city's ALPR contract. Regular council meetings and
-            workshop/agenda sessions both take public comment — the agenda
-            sessions get less attention and fewer people show up, which makes
-            a voice there count for more.
+            GJPD holds the city's ALPR contract. Regular council meetings take
+            public comment, in person or online. Council workshops don't.
           </p>
           <a href="https://www.gjcity.org/313/City-Council" target="_blank" rel="noopener">GJ City Council →</a>
         </div>
@@ -111,76 +108,147 @@
           <a href="https://www.mesacounty.us/departments-and-services/commissioners/business-commissioners/public-hearing-information" target="_blank" rel="noopener">Public Hearings &amp; Agendas →</a>
         </div>
         <div class="meeting-item">
-          <div class="meeting-item-title">Agenda &amp; Workshop Sessions</div>
+          <div class="meeting-item-title">City Council Workshops</div>
           <div class="meeting-item-schedule">
             <a href="https://www.gjcity.org/129/Agendas-Minutes" target="_blank" rel="noopener">Agendas &amp; Minutes →</a>
           </div>
           <p class="meeting-item-desc">
-            These are where items get previewed before a vote — often the
-            best moment to raise a concern before a decision is locked in.
-            Check the agendas above; they're usually listed separately from
-            regular council/commissioner meetings.
+            Workshops are where Council talks through items before they come
+            to a vote. They're open to the public, but there's no public
+            comment. Go to listen, then email Council or speak at the next
+            regular meeting.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- ── PUBLIC COMMENT SCRIPT ───────────────────────── -->
+    <!-- ── WHAT TO SAY ─────────────────────────────────── -->
+    <!-- Facts and questions, not scripts, so people use their own words.
+         Grand Junction only for now. To change a card, edit it right here.
+         Sources for the facts are in the deFlockAction project. -->
     <section class="comment" id="comment">
-      <p class="section-label">// Copy &amp; Paste</p>
-      <h2 class="section-heading">Don't Know What To Say?<br /><em>Read This.</em></h2>
+      <p class="section-label">// Public Comment</p>
+      <h2 class="section-heading">Say It<br /><em>Your Way.</em></h2>
       <p class="section-sub">
-        Pick the body you're addressing, choose a length, add your name, and
-        read it out. Public comment is usually capped at 3 minutes.
+        You don't need a speech, and you don't need to be an expert. Here's a
+        simple order to follow at a Grand Junction City Council meeting, and
+        some facts to choose from. The words are yours. A minute is plenty;
+        comments are usually capped at 3 minutes.
       </p>
 
-      <div class="comment-jurisdictions" role="tablist" aria-label="Choose the body">
-        <button
-          type="button"
-          class="comment-jurisdiction active"
-          data-jurisdiction="gj"
-          role="tab"
-          aria-selected="true"
-        >
-          For Grand Junction City Council
-        </button>
-        <button
-          type="button"
-          class="comment-jurisdiction"
-          data-jurisdiction="mesa"
-          role="tab"
-          aria-selected="false"
-        >
-          For Mesa County Commissioners
-        </button>
-      </div>
-
-      <div class="comment-tabs" role="tablist" aria-label="Choose a length">
-        <button type="button" class="comment-tab active" data-show="short" role="tab" aria-selected="true">
-          Short (~1 min)
-        </button>
-        <button type="button" class="comment-tab" data-show="personal" role="tab" aria-selected="false">
-          Personal (~2 min)
-        </button>
-        <button type="button" class="comment-tab" data-show="long" role="tab" aria-selected="false">
-          Long (~3 min)
-        </button>
-      </div>
-
-      <!-- The six comment-box divs (2 jurisdictions × 3 lengths) are rendered
-           here at runtime by comments.js from data/comments.json, which is
-           written by scraper/fetch-comments.js from a Google Sheet — see
-           CONTENT-TODO.md. A combination with no sheet row yet gets a "hasn't
-           been written" placeholder box instead of an empty section. -->
-      <div id="comment-boxes"></div>
-
-      <button
-        type="button"
-        class="comment-copy"
-        data-copy-target="#comment .comment-box:not([hidden])"
-      >
-        Copy To Clipboard
-      </button>
+      <ol class="say-steps" id="say-steps">
+        <li class="say-step">
+          <h3 class="say-title">Say hello</h3>
+          <p class="say-desc">Your name, and your neighborhood or town.</p>
+        </li>
+        <li class="say-step">
+          <h3 class="say-title">Say something about you</h3>
+          <p class="say-desc">
+            How long you've lived here, what you do, or why you came. This is
+            the part people remember.
+          </p>
+        </li>
+        <li class="say-step">
+          <h3 class="say-title" id="say-pick-title">Pick one or two of these</h3>
+          <p class="say-desc">
+            Tap a card to open it, and check "Use this one" to keep it. Share
+            the fact, then say what you think about it.
+          </p>
+          <ul class="point-cards">
+            <li class="point-card">
+              <details>
+                <summary class="point-title">The Money</summary>
+                <div class="point-body">
+                  <p class="point-fact">Since December 2021, the City has been billed more than half a million dollars for Flock, Motorola and Project NOLA cameras. On top of that, the 2024 budget listed $200,000 for the police department's real-time information center, which has a staff of at least three.</p>
+                  <p class="point-ask"><strong>In your own words</strong><span>[ what you'd rather see that money spent on ]</span></p>
+                  <label class="point-use"><input type="checkbox" value="the-money" autocomplete="off" /> Use this one</label>
+                </div>
+              </details>
+            </li>
+            <li class="point-card">
+              <details>
+                <summary class="point-title">Do They Work?</summary>
+                <div class="point-body">
+                  <p class="point-fact">FBI data shows Grand Junction police clear about the same share of car thefts (around 1 in 4) and aggravated assaults (around 7 in 10) as in 2017, before the Project NOLA and Flock cameras. Atlanta's camera network grew to about eight times its size, and its rates for those crimes barely moved either. Ours is still growing: the City's 2026 budget says "Phase 1 of the camera system build-out will be complete" this year.</p>
+                  <p class="point-ask"><strong>In your own words</strong><span>[ what proof you'd want before the City adds more cameras ]</span></p>
+                  <label class="point-use"><input type="checkbox" value="do-they-work" autocomplete="off" /> Use this one</label>
+                </div>
+              </details>
+            </li>
+            <li class="point-card">
+              <details>
+                <summary class="point-title">Who Searched</summary>
+                <div class="point-body">
+                  <p class="point-fact">In 2025, about 4,500 organizations ran searches that included Grand Junction's Flock cameras. They included Border Patrol and Homeland Security Investigations, which is part of ICE. Access has since been cut back, but the police department made that decision, not Council.</p>
+                  <p class="point-ask"><strong>In your own words</strong><span>[ who or what stops this from happening again, with this technology or the next one ]</span></p>
+                  <label class="point-use"><input type="checkbox" value="who-searched" autocomplete="off" /> Use this one</label>
+                </div>
+              </details>
+            </li>
+            <li class="point-card">
+              <details>
+                <summary class="point-title">Who Owns the Video</summary>
+                <div class="point-body">
+                  <p class="point-fact">The City's website says its license plate data is owned by the police department. But in November, Project NOLA wrote to the police chief that video from its cameras here "remains the property of Project NOLA," a nonprofit based in New Orleans.</p>
+                  <p class="point-ask"><strong>In your own words</strong><span>[ who should own and control video of you ]</span></p>
+                  <label class="point-use"><input type="checkbox" value="who-owns-the-video" autocomplete="off" /> Use this one</label>
+                </div>
+              </details>
+            </li>
+            <li class="point-card">
+              <details>
+                <summary class="point-title">"Very Transparent"</summary>
+                <div class="point-body">
+                  <p class="point-fact">In October, the City Manager said the City has "been very transparent." But its first public policy on plate readers came out that same month. Neither the policy nor the City's plate reader page names the companies or says how many cameras there are. Much of what we know came from public records requests.</p>
+                  <p class="point-ask"><strong>In your own words</strong><span>[ whether that's transparent enough for you ]</span></p>
+                  <label class="point-use"><input type="checkbox" value="very-transparent" autocomplete="off" /> Use this one</label>
+                </div>
+              </details>
+            </li>
+            <li class="point-card">
+              <details>
+                <summary class="point-title">Mistakes</summary>
+                <div class="point-body">
+                  <p class="point-fact">In September, a Flock alert in Gunnison was one character off. Police stopped a mother and two 15-year-olds at gunpoint.</p>
+                  <p class="point-ask"><strong>In your own words</strong><span>[ how you'd feel if that were your family ]</span></p>
+                  <label class="point-use"><input type="checkbox" value="mistakes" autocomplete="off" /> Use this one</label>
+                </div>
+              </details>
+            </li>
+            <li class="point-card">
+              <details>
+                <summary class="point-title">Facial Recognition</summary>
+                <div class="point-body">
+                  <p class="point-fact">In New Orleans, police got live facial recognition alerts from Project NOLA cameras for about two years, despite a city law limiting its use. Project NOLA says it doesn't use facial recognition on Grand Junction's cameras. Colorado law says police must notify Council before using it.</p>
+                  <p class="point-ask"><strong>In your own words</strong><span>[ why Council should ban it, with real penalties so nobody can work around it ]</span></p>
+                  <label class="point-use"><input type="checkbox" value="facial-recognition" autocomplete="off" /> Use this one</label>
+                </div>
+              </details>
+            </li>
+          </ul>
+          <!-- Shown by say.js; the cards open and close without it. -->
+          <div class="say-tools" id="say-tools" hidden>
+            <button type="button" class="say-btn" id="say-close">Close the others</button>
+            <button type="button" class="say-btn say-btn-main" id="say-picks" disabled>Show only my picks</button>
+          </div>
+        </li>
+        <li class="say-step">
+          <h3 class="say-title">Make the ask</h3>
+          <p class="say-desc">
+            These are the three things we're asking Council to do. Say the
+            ones you agree with.
+          </p>
+          <ul class="say-asks">
+            <li>End the Flock, Motorola and Project NOLA contracts.</li>
+            <li>Pass a privacy ordinance.</li>
+            <li>Ban facial recognition.</li>
+          </ul>
+        </li>
+        <li class="say-step">
+          <h3 class="say-title">Say thank you</h3>
+          <p class="say-desc">That's it. You did it.</p>
+        </li>
+      </ol>
     </section>
 
     <!-- ── TAKE ACTION — CONTACT TOOL ──────────────────── -->
@@ -290,8 +358,8 @@
     </footer>
 
     <script src="assets/js/site.js"></script>
+    <script src="assets/js/say.js"></script>
     <script type="module" src="assets/js/contact-tool.js"></script>
     <script type="module" src="assets/js/events.js"></script>
-    <script type="module" src="assets/js/comments.js"></script>
   </body>
 </html>

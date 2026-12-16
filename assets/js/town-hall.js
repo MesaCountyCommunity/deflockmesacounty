@@ -272,21 +272,7 @@
     setText("council-venue", c.venue);
     setText("council-address", c.address);
 
-    if (c.watchUrl) {
-      const sub = field("council-watch-sub");
-      sub.replaceChildren(link("Watch link ↗", c.watchUrl, { cls: "th-inline" }));
-    }
-
     if (c.speakerNote) setText("speaker-note", c.speakerNote);
-
-    if (c.questionsEmail) {
-      const p = field("questions-email");
-      p.replaceChildren(
-        "Send it to ",
-        link(c.questionsEmail, `mailto:${c.questionsEmail}?subject=${encodeURIComponent("Question for the Dec 16 ALPR presentation")}`, { cls: "th-inline", external: false }),
-        c.questionsDeadline ? ` by ${c.questionsDeadline}.` : ". Sooner is better, so it can make it into the presentation.",
-      );
-    }
 
     const actions = $("#th-council-actions");
     if (c.agendaUrl) actions.append(link("Meeting Agenda ↗", c.agendaUrl, { cls: "btn btn-outline" }));
@@ -317,16 +303,17 @@
       status.textContent = daysUntil(data.council.date) === 0
         ? "The town hall is done. Council meets tonight."
         : "The town hall is done. Next: Council on Wednesday.";
-      cta.replaceChildren(link("How to Take Part Wednesday ↓", "#council", { cls: "btn btn-primary", external: false }));
-      if (ev.online?.youtubeId) cta.append(link("Watch the Recording ↓", "#watch", { external: false }));
-      else if (ev.recordingUrl) cta.append(link("Watch the Recording", ev.recordingUrl));
+      cta.replaceChildren(link("How to Take Part ↓", "#council", { cls: "btn btn-primary", external: false }));
+      if (ev.online?.youtubeId) cta.append(link("Watch the Town Hall Recording ↓", "#watch", { external: false }));
+      else if (ev.recordingUrl) cta.append(link("Watch the Town Hall Recording", ev.recordingUrl));
       // Lead with what's next.
       $("#details").before($("#council"));
     } else if (phase === "after") {
-      status.textContent = "Thank you to everyone who came out.";
+      $("#th-headline").replaceChildren("Thank ", el("em", null, "You."));
+      $("#th-intro").textContent = "Thank you to everyone who came to the town hall on December 14 and to City Council on December 16. Missed the town hall? The recording is below. You can still email Council any time.";
       cta.replaceChildren(link("Join the Working Group →", "join.html#signup", { cls: "btn btn-primary", external: false }));
-      if (ev.online?.youtubeId) cta.append(link("Watch the Recording ↓", "#watch", { external: false }));
-      else if (ev.recordingUrl) cta.append(link("Watch the Recording", ev.recordingUrl));
+      if (ev.online?.youtubeId) cta.append(link("Watch the Town Hall Recording ↓", "#watch", { external: false }));
+      else if (ev.recordingUrl) cta.append(link("Watch the Town Hall Recording", ev.recordingUrl));
     }
     status.hidden = !status.textContent;
   }
@@ -388,6 +375,9 @@
         console.error(`town-hall: ${render.name} failed`, err);
       }
     }
+    // Rendering moves sections around; honor a #hash someone arrived with
+    // (the homepage banner links to #council).
+    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }
 
   init();
