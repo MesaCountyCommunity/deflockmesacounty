@@ -2717,7 +2717,7 @@ body:has(.ticker-padding[hidden]) .th-live-top {
 /* How to comment by webinar: steps beside the video (town-hall.html). */
 .th-online {
   max-width: 960px;
-  margin: 0 0 3rem;
+  margin: 3rem 0 0;
   scroll-margin-top: 7rem;
 }
 
