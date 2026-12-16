@@ -13,17 +13,11 @@ content comes together. Update it as items get resolved or new ones show up.
       which currently only links to the FAQ page. The Mesa County Board of
       Commissioners' schedule is still completely missing (empty
       `meeting-item-schedule` div) and needs the actual day/time/cadence.
-- [ ] **Public comment sheet has no rows yet.** The sheet is connected
-      (`config/locales.json` → `sheets.comments`) and `fetch-comments.js`
-      runs cleanly, but `data/comments.json` currently resolves to an empty
-      list — nobody's written a script in the sheet yet. Until at least one
-      row exists, every jurisdiction × length combination on `act.html` shows
-      the "hasn't been written yet" placeholder.
+- [ ] **What-to-say cards for the Mesa County Commissioners.** `act.html`
+      now has fact cards for Grand Junction only (`#comment`). The old
+      scripts sheet and `comments.js` are unused but kept.
 - [ ] **FAQs are thin outside Grand Junction.** Grand Junction has one FAQ
       (meeting cadence); Fruita, Palisade, and Mesa County have none yet.
-      Templates currently has one generic entry that every locale shares via
-      `locale: all` — fine as a starting point, but worth revisiting once
-      there's reason to say something different per jurisdiction.
 - [ ] **Numbers embedded directly in `index.html` and `flock-101.html`
       copy need sourcing**, now that there's no separate Findings/stats
       section to hold citations: the ~30 camera / 9 Flock / 11 Flock / 15
