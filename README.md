@@ -96,7 +96,7 @@ Notes that apply across all of them:
 - **The Templates sheet is paused (2026-12-16).** It still held old emails, so
   the pull skips it and keeps the templates in `data/*.content.json`. Once the
   new rows are in the sheet, move the URL in `config/locales.json` from
-  `templatesPausedUntilSheetUpdated` back to `templates`.
+  `pausedSheets` back to `sheets.templates`.
 - **Public Comment is not shown on the site right now.** `act.html` uses fact
   cards written straight into the page (`#comment`) instead of full scripts,
   for Grand Junction only. The sheet, `comments.js` and the Commissioners
