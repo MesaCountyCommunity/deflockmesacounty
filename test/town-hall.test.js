@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 
 // data/town-hall.json is edited by hand (often from the GitHub web editor),
 // so check the shape town-hall.js relies on. A failure here shows up on the
@@ -52,6 +52,14 @@ test('town-hall.json: links are full URLs or null', () => {
   const yt = ev.online.youtubeId;
   assert.ok(yt === undefined || yt === null || /^[\w-]{11}$/.test(yt),
     'event.online.youtubeId must be the 11-character video ID (the part after v= or /live/ in the YouTube link), or null');
+});
+
+test('town-hall.json: slides have a title and a link that works', () => {
+  for (const s of data.event.slides ?? []) {
+    assert.ok(s.title, 'every slide deck needs a title');
+    assert.match(s.url, /^(https:\/\/|assets\/slides\/[\w-]+\.pdf$)/, `"${s.title}" url must be https://… or a PDF in assets/slides/`);
+    if (s.url.startsWith('assets/')) assert.ok(existsSync(new URL(`../${s.url}`, import.meta.url)), `${s.url} does not exist`);
+  }
 });
 
 test('town-hall.json: text fields are non-empty strings or null', () => {

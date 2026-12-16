@@ -166,6 +166,10 @@ sheet, no build.
   appears under "What to Expect". It reads "Watch live" before and during
   the event and "Watch the recording" afterwards; YouTube turns the same
   video into the recording, so nothing needs changing. `null` hides it.
+  To swap in an edited upload, replace the ID here and in `joinUrl`.
+- **Slides:** `event.slides` lists the decks under the recording. Link PDFs
+  in `assets/slides/`, not Google Slides: anyone who can open a Google Slides
+  link can also read its speaker notes.
 - **`council.startConfirmed`**: `true` once the agenda confirms the time.
 - **Joining Council online:** the steps, video and registration link are plain
   HTML in `town-hall.html` (`#online`). The City's registration link changes

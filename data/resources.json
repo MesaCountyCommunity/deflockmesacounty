@@ -13,10 +13,28 @@
           "description": "A crowdsourced map of plate reader cameras, centered on Mesa County. Spot one that's missing? You can add it."
         },
         {
-          "title": "Town Hall: Monday, December 14",
+          "title": "Town Hall Recording",
           "from": "DeFlock Mesa County",
-          "url": "town-hall.html",
-          "description": "In person at the Central Library and online, two days before City Council's public discussion on license plate readers."
+          "url": "town-hall.html#watch",
+          "description": "Our December 14 town hall on Grand Junction's surveillance cameras, with both speakers and questions from the audience."
+        },
+        {
+          "title": "Town Hall Slides: What's Happening in Grand Junction",
+          "from": "DeFlock Mesa County",
+          "url": "assets/slides/2026-12-14-dfmc-town-hall.pdf",
+          "description": "Quinn Miller's slides from December 14: the cameras here, what they cost, who searched the data, and what we're asking for (PDF)."
+        },
+        {
+          "title": "Town Hall Slides: Project NOLA and Surveillance 101",
+          "from": "Eye on Surveillance",
+          "url": "assets/slides/2026-12-14-eye-on-surveillance.pdf",
+          "description": "Edith Romero's slides from December 14: a short history of surveillance, and how Project NOLA works in New Orleans (PDF)."
+        },
+        {
+          "title": "Slides: Who's Watching the Cameras?",
+          "from": "Talk at Indivisible Grand Junction",
+          "url": "assets/slides/2026-12-08-indivisible-gj.pdf",
+          "description": "From a December 8 talk: where the camera data went, what it costs, and who sets the rules. Includes the speaker's own views, marked as such (PDF)."
         },
         {
           "title": "City Sets Dec 16 Public Discussion",

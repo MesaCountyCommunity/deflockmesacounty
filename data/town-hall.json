@@ -14,15 +14,27 @@
     },
     "online": {
       "platform": "YouTube",
-      "youtubeId": "1-6UTTKcqk8",
-      "joinUrl": "https://www.youtube.com/watch?v=1-6UTTKcqk8",
+      "youtubeId": "08xkQo0Zeok",
+      "joinUrl": "https://www.youtube.com/watch?v=08xkQo0Zeok",
       "dialIn": null,
       "note": null
     },
     "rsvpUrl": null,
     "questionsUrl": null,
     "recordingUrl": null,
-    "recordingNote": null
+    "recordingNote": null,
+    "slides": [
+      {
+        "title": "What's happening in Grand Junction",
+        "by": "Quinn Miller, DeFlock Mesa County",
+        "url": "assets/slides/2026-12-14-dfmc-town-hall.pdf"
+      },
+      {
+        "title": "Project NOLA and Surveillance 101",
+        "by": "Edith Romero, Eye on Surveillance",
+        "url": "assets/slides/2026-12-14-eye-on-surveillance.pdf"
+      }
+    ]
   },
   "speakers": [
     {

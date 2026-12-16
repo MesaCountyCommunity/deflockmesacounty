@@ -229,6 +229,7 @@
       live ? "." : "",
     );
     box.append(note);
+    if (!live) box.append(...slideLinks(ev.slides));
     box.hidden = false;
 
     // Through the day of the event, put the player above everything so
@@ -243,6 +244,21 @@
       $(".th-hero").before(top);
       box.querySelector("iframe").loading = "eager";
     }
+  }
+
+  // The speakers' slides, listed under the recording.
+  function slideLinks(slides) {
+    if (!Array.isArray(slides) || slides.length === 0) return [];
+    const list = el("ul", "th-slides");
+    list.append(
+      ...slides.map((s) => {
+        const li = el("li");
+        li.append(link(s.title, s.url, { cls: "th-inline" }));
+        if (s.by) li.append(` · ${s.by}`);
+        return li;
+      }),
+    );
+    return [el("p", "th-cell-label th-slides-label", "Slides from the town hall"), list];
   }
 
   function renderSpeakers(data) {

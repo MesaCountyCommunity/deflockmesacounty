@@ -2430,6 +2430,18 @@ body:has(.ticker-padding[hidden]) .th-live-top {
   margin: 0.8rem 0 0;
 }
 
+.th-slides-label {
+  margin-top: 1.6rem;
+}
+
+.th-slides {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  color: var(--dim);
+  line-height: 1.9;
+}
+
 .th-recording-note {
   color: var(--dim);
   line-height: 1.6;

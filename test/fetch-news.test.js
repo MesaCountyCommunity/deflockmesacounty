@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { buildNews, parseRss, cleanTitle, mountainDate, matchesSection } from '../scraper/fetch-news.js';
 
 const rss = (items) => `<?xml version="1.0"?><rss><channel>${items
@@ -110,7 +110,8 @@ test('data/resources.json: every link has a title, an outlet, and a usable url',
     assert.ok(Array.isArray(sec.items) && sec.items.length > 0, `section ${sec.id} has no links`);
     for (const item of sec.items) {
       assert.ok(item.title && item.from, `a link in ${sec.id} is missing its title or "from"`);
-      assert.match(item.url, /^(https:\/\/|[a-z0-9-]+\.html(#[\w-]+)?$)/, `"${item.title}" url must be https://… or a page like flock-101.html`);
+      assert.match(item.url, /^(https:\/\/|[a-z0-9-]+\.html(#[\w-]+)?$|assets\/slides\/[\w-]+\.pdf$)/, `"${item.title}" url must be https://…, a page like flock-101.html, or a PDF in assets/slides/`);
+      if (item.url.startsWith('assets/')) assert.ok(existsSync(new URL(`../${item.url}`, import.meta.url)), `${item.url} does not exist`);
     }
   }
 });
