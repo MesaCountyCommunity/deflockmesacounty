@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T19:40:21.387Z",
+  "fetchedAt": "2026-12-24T19:38:19.701Z",
   "sections": [
     {
       "id": "local",
@@ -27,12 +27,6 @@
           "title": "Meet the designer behind one of the three DNR State Park license plate finalists: “Palisade Head in Harmony”",
           "source": "KEYC News Now",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRXdXTUU2YWxVLW02RTdOUDllbFdTUjNZNURyWlVaV0pNUlNibE5Bd1NtVEgyeXlyXzNmbXFhejhzek9pcmNOSWJZUE5SbDI0YThyenJlYXVuT2NBLXpwaTJFYW1yZmxCQWMzLUFwXzBuVlB3cGFabGYyYnM5NHNwblRheC1jZ19fUm4tb1JoSlFMTFV4N0ZmcEZPaU9LU2ZoTHlKVUZtU2o5NmtfYzlQQXF0SWRrUWVyNzZmeXVybHBTUdIB1gFBVV95cUxQX0dYVmtkaDF2RDVtOWtiSE95S2lHNUxQVEtKQ1MtVlNYeTgtNEhXYmNfSVNIM2JCRTVRQWwyUFFGd2hGT05qcUZJTEg3RjJnckVRRVRlcjBoY3JZdEZhVUd6eHpxUmF6UzdQeDdyREcxc1ZVb0M2S3R6WWFfMnA0YUpvc2tmQXp2SGlmcFZpYXgwMDdzYXZ3UnBDODhteU5DOTJEM2VRNnd5Zlg0YWdMNzhKRHVVdVB3dkJ1c2x2NWxPN241TkRSUXR6WlMyN2VjSnVtMW9n?oc=5",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Flock Safety cuts 28% of workforce, vows new safeguards amid ‘most challenging year’",
-          "source": "The Grand Junction Daily Sentinel",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVkprTVg2UFhPZl9fWHgwWXljYmh4bnF2VGlLd3BJSUJReWRXTmM5NjRnc1JpUl9WS2NDRDZOZl9jYmFlQmZHVWpqOWNjMjRLYzNBbFZHTC1kdjBUTm1pampVVVRlOUxKUkhZQnpIbTMwSVhCZGdPSHp0d1JQc19sRWVFT0d2REdqUVNhaU9qMUxsYzE5N0kyM3o2VFlvdjNPdU9QWnRlaGJobDN0Z3ZCb1lITVZqc0t5aFpnSWxRbDUwUEEtbjN3YXFZb044T21JYW9UZ2pQMmxiWGVOd053TDR3Sm1lQ3I0WTFhNTkycHpUVEt2UEZjbdIB_gFBVV95cUxPMHJIYlBBaHBDR0Q3QWQxejM2TWdGbjRrWW00bmF4Mk5aaHA1Ym9DWDd1LWhKWVBSQVlscjQ1dHVlM3BuSEo0cl9CaWpPckVsZmZqSFQ1MjAtWUlLMll3QjR6bnRrTFFJNWtMSTgxcTNaYjRyMC0zcmN3NERnelZDeFVtOFlDX3ZiQWY4OTdFS2pfbG1jWS0xVzllUGQwT1N5VF81NFBhU01LaHVfRUhCZGw4NHhCMDg3Z3d2RmRpZDJZZGVCZ05LbGxxTjhIVldSTWdvS09XVEJCcEtLWnNad0taSWN3ak5pUVR4TWNpaE1HV1doQXd0SmxkQ0JTUQ?oc=5",
           "date": "2026-12-03"
         },
         {
@@ -94,6 +88,12 @@
           "source": "KJCT News 8",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaFVoenNvcnRiVnR6bVlWY1R3aExJYkFlMXFvYjJXRktTTGstTWk2NUNNSVg5RlpjOVpLZDJvaEFWVTVHaFNhZTFuRUdZZzB4eWhKdVR1SGstVUlwWlNLRExtbXF3eFA3a1JTcGplQkJ2Y19FQjBkY213YW5RMXd5bkwzN1JnMlQ0YWFBcWI4ejBUUUNNSmh6UENrdkJKNDQ?oc=5",
           "date": "2026-08-18"
+        },
+        {
+          "title": "Beyond Speed Cameras: The Quiet Spread of Automated Plate Readers Across Western Colorado",
+          "source": "Kool 107.9",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13TDhtRno3Qk1nU2NHemhQaXZUWGdDWXVjcVVBdTJueW5xSmI5WlpaZTF5MzFVeTBwODh2ZVl0STRMRndqX2ZrZldRNXZhWUhKWXBkQzRaVE4yUDdYb0VvWEZmUmxQR2hG?oc=5",
+          "date": "2026-08-11"
         }
       ]
     },
@@ -180,6 +180,12 @@
       "label": "Around the Country",
       "items": [
         {
+          "title": "License Plate Readers",
+          "source": "The Newtown Bee",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkRVVTNHB0ajVCUWhMQ0ZQV3lKdXpVNTZINE1aY0hQdUpTdGlwNE1NZkVBTjNEQTZNZWZRZ1d1Umk3eXRlRzh2M1hQdkxneDQzZ2p5WktRanhfWFlKd2d1SDZRS1ZhM0hCNXc?oc=5",
+          "date": "2026-12-24"
+        },
+        {
           "title": "We mapped 130,000 Flock cameras across America. See the ones near you.",
           "source": "The Washington Post",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcXFqY2dLMHBOSVZ2VnhLbkV2NFlaYTJJZTJqSWZEWGtLNnh3TEZfcjVtMm04TFZ0cHc1Q1pfREU5bEJ3S1JaYjFiV1BQbmw4TDY1eXBjd3hKNkhZMzd0NkNhV0ZZRGRXSXFZTXI2V0NlNEFqWDhkVWZhcEdKRWpWQ3M0SUtHY2xSUXRYTXE1b2R6N2JKcktlaFlyeldWMWVNVWx5SDZIVjVUYUNWcGZtTDRON2JmaG55Ulg1OTlBRTVqM0VLU2lmRw?oc=5",
@@ -192,9 +198,45 @@
           "date": "2026-12-23"
         },
         {
-          "title": "Black Americans live near 54% more surveillance cameras from Flock than white Americans",
-          "source": "TheGrio",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeENSYlQ1UjJMTlJNQlc4Tmhfb201dHN6R05RV2MwWklKVEIzampnQTJkUXY1bDZkakhJcHFueC1NTmx4SmF2T3lkUDY2UnQxVjNwM1kwdU1sVV9pSVpxdWJlM1FzaDVlTkI4RXNpOHdIVkVRUHZzVnB3eTJLd0xYczVULWQ1aUNmQ3c?oc=5",
+          "title": "West Bloomfield votes against new contract for Automated License Plate Readers",
+          "source": "ClickOnDetroit | WDIV Local 4",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM2NpUXJ3Rll2WWdLS3B6Qy1TNHYtZFFwMDJEZ2JFMnNiMW05RDhrTGE0SDBFWFdrUWZJUjA2LUNrdGx5bGVrWEd3cS1MNDJUOEFDajZBQ296SjJ6OGlZbENBVEstTjhqZ1hrcGFBS2Fmc010aURHeDdFV3hlZmhTQW5sNGEyWTRtdW9xWmZGTVdVRmdvbnc3N2dRVUUyRlFVNDRwUGtZQU5tcDN3dzdWUjJlbkRsVVNiNW5ncnRzSjZvRmsxS3c0dWthVXQ?oc=5",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "A Detroit Suburb's Top Cops Used Flock Cameras To Track a Critic, a Federal Lawsuit Says",
+          "source": "Reason Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnJ3LTJMOF9vaFdQUmFKaXUwNkxmQ0g3TEs4aWtMNnFDNlJneW1KTTVwU2hLNDU4eUhrYWZ6ZHUtazBOZHdXWFRzOVBxeF9wTkgzNE9UaUtNaVk0LUtVS0RhU1JySUg0MTl0MjRhM0Jyc1BSZDA3Y1pzYjVwYnU3M3BTVzczOENORkNKZzFBTVp5RVhTWEZZNjhiRWxJQmdqcERRZWdwem9GYmxQWkhDV3gzbm4yYnd6?oc=5",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Ban Big Brother: Ban ALPR Cameras in Virginia",
+          "source": "ACLU of Virginia",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxWkJENjNjNmxUTjRhOWFKYkVBNDRlUHRvREVKcUVxaEdzWjRpMnhDdDRzSjdpamtoXzk5U3hnSGFKTm9MWmExcGdFcC11UTJEYzNvMUQ2Z0YyNE0yTXVfVkZ5RkNrdnBFV0NsSnRB?oc=5",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Texas agencies to keep access to Flock cameras well into 2027 despite state funding freeze",
+          "source": "FOX 7 Austin",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOW1XWjRHcGk4U1NuNXBpaklEWXlNYzlBd05OcC1objN1QXhESlhZQWZzNS13M09XT084OEZlQ2dUdXczeDhYVlVyYXhWU3pTRVgtbWI5djJrOTgwVkpsV2pEbTcxMGg0OE1Qbk9fWDItYzJBR3NScXNOU1NLVjc3SXZnMzlEd3lHZXFwU1d5NWFpcjAxY2tockhuSm5BNVBHSDRyRXdpcXNWd3RGYnQ2VNIBtgFBVV95cUxNSmVKS25PZlJaZ3luNjlZWjk4cV9jSEFObkhKOG5zXzI4bG5TUHZKNVRWamhPV0Vkazk1ejk5NmFGUEZCWFVOcHZod2ZBWEp1TWxFZklZZ01US0ptSkdDamFBUzdhNE9oT096UHl6ektfMUxSazhFUXFFeFBiel9iZlFiYmlrWUszNjB1QmlNQndjWFhHd2piMVYyd29Nc19kWkhTbUpNQzNNVXFLa1Q1NVJ4ZjdyQQ?oc=5",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Indiana lawmakers weigh new rules for flock cameras",
+          "source": "WSBT",
+          "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQbC1NMmVVQmNUX05JYm5jWXllV012S1FCVzJIaUpLN2t6My1qWmlJSldFVDlpT3F1UUlURzRQSjFFdW82RmxMWi1JVURKSENZZ2xqQzFKRk5McjkyMGtrX1lTSDNQbm8yTE1rSXQ2eVg0ZFVzWnhiN09aUFV0NF9jeU9SbThjM0NyQ1k1ckZuTElmQzJYUmo0TnhIWUpGUWRkbjZ0MUptR29wZjZ2MEVwR0RrSE80Q0JVdTRyQWh1LVd5VjEyNzRrNEluNDVkclRrbnhIVDROeGdfWWVSTTZRVFNaU1U1cEFzOEJ2R2VfM1hLVWJyQldvM2k5M0hkYVdEMGQ3amx5SXo5U29aRGtzREhhdVZNNE9WTDNjS2Zpb3lMOFJURjc4MnJBb3pnRHBZaFVoM1g2WThwc2c4dlRWN1FFOUhWTXNpd1hoczN6Nkh5cEZzUkkyN0Jrc2I0Qk9iTEk3aC1YSUxqQlZZRW96VkNqSnMtWXhUU1dpUE95N2NYMGdaTVNtdjkyZw?oc=5",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Monongalia County residents continue to voice opposition to Flock cameras",
+          "source": "WDTV 5",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON3RjalhrTkswQ2lsYUQ2dDZLMkdyY3IwbUg2LUhuN2tWWnRqaEFCRlBZSmtlVGRRbUtZemJ2VHZDY2pYbUV0WWpQMF9GVXNvcGg5VE1jcS1UN0Noc0lPZjk2R1ZWN2lYRTBwRzJFS21ZYjU5SUItbWpMYkxUdzg3RFdZVHNhbno5bjBPNkxwdk9sUHJWSHY4di03UzdQSWs3U3fSAbYBQVVfeXFMT3ZtZ1pqN1g3bFUwYlVXd0wyQXZsVXloTVhFM3hTa3R2Y0RiTFRjVUJDVDZlbFdyQngzbElLUHhuVklEWW8waFJPeGxsM3J4Wm5aT19jOWtHYUpWWUpEOEdlY2tkQzBTcFZNalNqbkRQbnViTFVxcXlud0I0dm1fSm5zbVJMZ3hpeDUtS05KSEpVMUpIYVlEd0ZrUkFXcFBYaHMwOHJaeV96Y3pqSUdfWGJtb1VDc3c?oc=5",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "State lawmakers file competing bills to ban license plate readers statewide in Maine",
+          "source": "WGME",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX05sdlFxTm9WR1ljci1BMjBZVko2MUplQ3YwdXV3NXlGSXpHMnRsczdlTFFjOFpLc2ozVEQxSk5lYjdsRDdKQ3dTd0RSM1dXb1FoWGhNSzN3WDZBOTlTNG54aG55NW5IRnpFMDU3ZkVYWUh1UklBLWt2Vm95Rm9LQnBoMHVSNGVwNExXWVNQWkJkakEyMWRFNmNwMmtwSm53Ql9aSlp0TGQtSmI4VzE0eHhR?oc=5",
           "date": "2026-12-23"
         },
         {
@@ -204,70 +246,28 @@
           "date": "2026-12-23"
         },
         {
-          "title": "Great Neck Estates plans to add Flock cameras across the village",
-          "source": "Newsday",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONHhkY2xIS0FWVlZTOUhQWGxhY3Z1RjU0b1otMFdQWXFJYW94enRWM1p3dTZXR1FMS2JBUXJMZFo2aFdBZXNHcnRoXzAwS2tEblc2TE1BampZOFdlLTAxc3VMQWl0NXJCM0h6dFpZS3VkWl9kOExaV2g3cm9McnpScGdBYUVNbFZNSDAw?oc=5",
+          "title": "Owosso City Council bans Flock cameras as Lansing weighs similar move",
+          "source": "Lansing State Journal",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVUZteUtOaUREMnZYWjQyRXU2TV9Ja0ZhUTg3bG9UOHI0cFZkOHNOYlZlQ0dWLWVveW01bWRBMVFjcWp0Y3BqcEM1aERKMmJOc3ZTRGRUbkJhdHl5QksweDhXajAtX1poYVdOOE5PM085eDhOMkphRkJ2V284OHYtQmVlLXprVUhfa25mODQyMk9vQXJrb2l1aFBPdXYzUl9aRzNXYnRVNlRQRFVLSDFnSEYtdTQyOU83LTJLMURoVXAzRUtVd1pxYVM2dDMwOURPa3pHdEdicEM?oc=5",
           "date": "2026-12-23"
         },
         {
-          "title": "After An Independent Review, Woodbury Is Trading Flock Cameras For Axon",
-          "source": "Woodbury News Net",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWk1CTFBLU2NDSThxVmJ0eE84YlRfQXpaTUFiSVpJSGhzTE9VVzdUOUdKbjlsQ1dVUzhGeVBfTVd5Rng0WXlNaDl5clpEM0xNSDQxV0JZSkpaeUROcjY5WUpmRUw4WFRVLUZHd0sxQUtsNUpHcHJRRXVnVHE4dTg2cWYyZ0M0cXR0b2tZdXNmSkVFdHdPWVNPSThBR2ZYdzdBSlBMTUhjX1UzRFBVUklRZDNTRVMtUk0?oc=5",
+          "title": "Flock Safety Plans to Delete Police Search Logs",
+          "source": "Officer",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUjBPcFF3VFhpTWlsTnRmRnR1S2tmSU1wQzFENmh3N2Y4a0cyWmhuUGpxWklZZ19MMXRwQ05RWTNCUGRaTTVfYUhITXhqM1VaNU9RLXlfeDRuYWJTbkN5LU0wWUtpd29rbXIxZzBRSzNqOTE1UUpTS21wNmxsR3hZWFFUZkRNTEwyLThLaE5oS2xQQmhYZVBVNXFDVnc?oc=5",
           "date": "2026-12-23"
         },
         {
-          "title": "Dayton hires firm to investigate license plate reader data sharing",
-          "source": "WYSO Public Radio",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcnBRUFRtQ1YwY0trLWE1cHF0cHd0UE92XzJyTDQ1WEotTlN3YmYwdU9kWEhZSk51UDlabmd4VHZVVGs2dTUtSVRvWUtmU0EteEFMOHp2TlRHZ3UyWTJtTjVOTFlTc3JGVG1ELUpheDd2Qk5ZN1RjaEtWMzYzUzRvMkF1TlUwd1BWd0t2M1dIY3hvRVBFQU9XQThEVFZUTWZ1anoxYk9TZldLY2hzMERNRVNpU3JoUQ?oc=5",
-          "date": "2026-12-22"
+          "title": "Black Americans live near 54% more surveillance cameras from Flock than white Americans",
+          "source": "TheGrio",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeENSYlQ1UjJMTlJNQlc4Tmhfb201dHN6R05RV2MwWklKVEIzampnQTJkUXY1bDZkakhJcHFueC1NTmx4SmF2T3lkUDY2UnQxVjNwM1kwdU1sVV9pSVpxdWJlM1FzaDVlTkI4RXNpOHdIVkVRUHZzVnB3eTJLd0xYczVULWQ1aUNmQ3c?oc=5",
+          "date": "2026-12-23"
         },
         {
-          "title": "Mid-Michigan community prohibits purchase, use of Flock and similar license plate readers",
-          "source": "MLive.com",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcEJLZGhZb1phMF80WXhKSU9HMVR3TElhMElVNGpDT19LXzlCaEVZNU1DVnlEOEkwMDd1V1VON0VEaUJ0VjdoRHVnZmg1bnlBeEo0TDRhd3VOeldUYXRmbW1OcUI5bERPLS04dml3MHhNSzFfVnVXbjI4eTdTR3Nfbld0Yml2MDNoOFNoeHhvNDJCaHJaZTkzdGxsWElTQjU5Rlk5QjNGUFFma1N3QW5RNERuYW9LalJQZXp0SjM1NFpDOXlBSk9paTdMOWVmTEE?oc=5",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Commentary: Providence City Council took the easy way out in banning Flock cameras. Now comes the hard part.",
-          "source": "Rhode Island Current",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRmdFWnJ5MEtXQzBrbF9DT2RrS05UTGhOT2MwWFBjQ013c0NQeDVDcllYa1Q1ZGdWWWhxM0NuNnNpQzlvSUlUMzZjcV9aVmFXZUtWMDd0MGtpbU9Pbms3UzNpX09JNGRLN213ZVNVb2QxSUpvUk9fMmVZdGxaWG5DY0k1R2JWYTZxYl9oVzdpOXQ4ZWVvNnpBQnRHNFlxczdycFZGeGJZRjd6U2ZxUFRPLXdMMjZPSkJRNkNHcnNkVW9BU0paNTRrVG1Hd0pIb2d1S2hB?oc=5",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Flock Safety Will Erase Pre-2025 Plate Camera Search Logs, Including Air Force Searches, Jan. 1, 2027",
-          "source": "Military.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYXVoS3hwYUFFRW9JV3BqVXZMa3p1VHpoRzNhbUs2ZVpzVjNDWG1xd0Y1YU0wdkcxMGFoaDI3YTAzR2lqbzh4cGpsREdNVXpsR2xJRThkN2R6ckxlTi1ZZ1o0anpOdjB2Ul9EZmFLZUo5eHNkS19rRDZYWDRwNkYyY2l6YzVVTTZqNVAwWTJTZkhvYnJOZ2ZJZGxlcUJMN05lT2xvbEFVVGdTb21hUG5nejBVV3U3b1cwaHB5dFlzOHpidw?oc=5",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Flock Cameras Make 600 Million Errors A Month. Should Police Trust Them?",
-          "source": "Reason Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnI0UU9YT1NHYmZUVUpGbGlVVFY0SlFTT3AyTndsUURLZWZuTThQVm9IY2tSdWhfWGpla19oTEtFb3Z2OVVka2hxTThSV3ZQNEFEQkdiRnVWOEhxUDg2ZW13Wk5aZlZfbzg4QUUtUDF3OXhVR1hRSUJrUEphLTlMLVBWaF95aUpUZXRFTjE5NnIyaEc5U0NKV29vZFBKbWZHNWlCTVA3RThHTUE?oc=5",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Don't get rid of Flock cameras. Regulate them",
-          "source": "Sacramento Bee",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yYlNsU0xKS1ZDS1hNcUQ4NnlLczZfWHZ4SXFrX0RCU0VKOFBydWgzVW1CaEg0eHBTSGJRek9LV0dxeUFSdHUtX0sxc05DNFJZNlQ1dzM5RnpndmwySEtvMWRiN0RZelpaNmtRaw?oc=5",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Letter: Address problems; don’t eliminate license plate readers",
-          "source": "Daily Herald",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS0ZEaWVxR3lLSWljZlRQUUJ3eHZZZVRsLWk2aHJPRWRhSTVoaE9BMnFTYldiVkp5N2htTlFRekJaNUo1TUd4Slh3S2RSSW1SZUQ4NXoteUROeW1TMUNPY2lRNzBqSXk4ZV9Wa2FJZXpZcDJMMVctVDgtQnM4V3N6aC1sMWNXRkt4UDFQWFVrT2tFQmo1Q1EtRm5oM2dHTmI0MkE?oc=5",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Flock offers to keep Texas license plate readers on amid funding pause",
-          "source": "Dallas News",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHVSNFdlOGhlVC16M1Y2R2hQRnk1MUdoSnRpU3dZemJ1NFFzTnY1UUdSVDdzWkhUellRbm1IVFE4dndBUlNIT0NaX1ptclFTSzhENklnZ1JuWmVTcFZSM3V6YkRMa1FvM1lOXzgtbjA1Y3lhdWFUSHZCSHZtNzJlR2h5T0g0YUY1QlA3X3JKLVFzQUVtOURIMXN5SnpvSjY3SDN1ZXdweU1JQjRqOFN1cWxR?oc=5",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Owosso City Council bans city use of automatic license plate readers",
-          "source": "WNEM",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRjk2VEJyMFRHdFRtVVlvX01POVhwdmhZbXRvQ2VzbG5RblZRX0p6b0RlekdBQldBT0l0eTZkU0k4YTVsaUc2NjZwMnhjWEF2eG5tMUFRVEFuNDBjRloyTTJfVGRVQ1IyOEZkM3RONi1aNF9lQWsyWXpXNkhDMmdPdlhEZlJkN2d5WmkwcUY2SGlwSGhzVTF4VzdfeEFINEHSAbMBQVVfeXFMTXNqT1hrSXdKQXo5WVVOSE1TLWtZRldkTDJzSThtV2RTT0FmTTlzNlpEaWtKOFFIVGszb0ZQXzF2bGpCd0dDMEJWU1lTa1VHTXpxNzdaZjZzTGlKOG83TmZuSWhMLTJsNXhnQlVVQ0xMRzdwSFZ1M1BMdFpPbG8tX2N2Q3JjM3ExTHhaM1hoalJaVldsaURkR0Z3SmdZUXIzWVRRMWVmZXNiY3M0Nmo3X2ppVmc?oc=5",
-          "date": "2026-12-22"
+          "title": "Huntsville police say license plate readers help recover two stolen vehicles",
+          "source": "AL.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMnZBWmMwOXl3VnVidHlaWlMwVzJuRU5wTTNDUHNLbmJhdVlob1VpWkYtZGVaOWtXV3JMdUlxX1lLNFd4ZU5za3VrbFFjdXd3ejFyNTNoZVBSYWMtQ3dEYjhwUFdkZXBBeFNna0g5UmhBb0thS0lWYzZlNFNxU0V5UjJramdEd2NYZFNrUjQzMXI3dTl4X19sT19ocFNaWURWY005WTA2bjJvT3R2ckRIai1lUkRTUzg3Sjl2VS1pc1hCUQ?oc=5",
+          "date": "2026-12-23"
         }
       ]
     }
