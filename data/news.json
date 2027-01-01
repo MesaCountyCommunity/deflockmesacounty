@@ -1,10 +1,16 @@
 {
-  "fetchedAt": "2026-12-30T23:45:59.567Z",
+  "fetchedAt": "2027-01-01T20:58:23.532Z",
   "sections": [
     {
       "id": "local",
       "label": "Grand Junction & Mesa County",
       "items": [
+        {
+          "title": "GJPD defends Flock and similar tech, local pushback persists",
+          "source": "The Grand Junction Daily Sentinel",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNM182cUJWQWV5QnF6cUpKTUdUYWdQSlpuMDM5UndPbGtVT1NZQ0dtekU1SnE0NnYyQkFhaFlmV1NoSDNKSDFfQTlUeEU5M19jSlF0eXNuRVVlRnE2WlRzRkFwb1FJalVSMzE3bXN4WEpqckl4dVNacFJFQTJFWW5QVmg3ejU0aUdXRmQ4dXFKOUIySm5KRV94SUFLOGVCMVVDb0hwUEhrQnlwZURLcHBiYzNNSkhvY2V4TUdfVHU0TG5EZnVCR2Y5WWI3SWk0ZXcyZjdTTXVHSmdxdlNhUi1uQnJUZTd5b0xPT3BsYXd4c9IB9AFBVV95cUxPUjY5cjhrVVhVSndIVVhsenk5UGRRcVhIdHgyUUlXSkVDcUwtbnIySUE2TWc1dW5qaGFOQmlkaHpsaWtDcUYxOFpjSzI3UGZ0MUwtdjhEUU9KbFhUeU5EcUwyWFd3ZTVkZFhMSEgwWGotR1hNOFVwcGFhQkx1Z0s4S29jVjktRXlaNzBYQmZ3ZVZROURyQVVJY1JuQy1LM1B0dmdTWTFfTmRVR1BnUmtuSWRjTS1aQTU0MHdnREVuUDRDazZEbThoblNsR2tQWkJPMXhaMC1YRnI4SktKZ2h4akFMOV9WcjdmRVdhd01zWEZ4RmZj?oc=5",
+          "date": "2026-12-18"
+        },
         {
           "title": "Flock concerns at forefront of City Council meeting",
           "source": "WesternSlopeNow.com",
@@ -88,12 +94,6 @@
           "source": "KKCO 11 News",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnFxVDVuWGw3YmxVRm91WmlIRlgzcDY0YlM5SnBvakk0dHpqZ1JCSFlUNVJsY3U3b0xLdjlXZ0dMU3dyWklaSFE0NmdkSE9sa2tXYnB0aVg2OVpxODZCM2d6SVVrSGJVdVl3dnN2YU5FNk1oTWpJTlN0dldkNUl3R0xHaGR3a3JaVUJoRFlwVmRvZ3AtQVFoSFBIWV9kaWVNNlFzMWRR?oc=5",
           "date": "2026-08-18"
-        },
-        {
-          "title": "Beyond Speed Cameras: The Quiet Spread of Automated Plate Readers Across Western Colorado",
-          "source": "Kool 107.9",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13TDhtRno3Qk1nU2NHemhQaXZUWGdDWXVjcVVBdTJueW5xSmI5WlpaZTF5MzFVeTBwODh2ZVl0STRMRndqX2ZrZldRNXZhWUhKWXBkQzRaVE4yUDdYb0VvWEZmUmxQR2hG?oc=5",
-          "date": "2026-08-11"
         }
       ]
     },
@@ -102,9 +102,21 @@
       "label": "Colorado",
       "items": [
         {
+          "title": "Some Colorado communities end Flock camera use while others resume usage with new guidelines",
+          "source": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkkzWXpVbGdLT0hoZEQ2aUV1RWVmUjlQc0M2NllJWVRaVmR3OTlCV05YX2lOS1FaaGtjaVVZVHJjNE44b3JkRWR5a0VMM3ZPd0RBb3YtN2w0RExSNWFwSFdfYjVaWXAwTzZSN20zdWpfUzQ1QnA1NjFybzRZX0dOTmxhTF8zbkxLQi1lT3NybnZUVzV0cnVDQ1d5ajJTZmgyWjFn?oc=5",
+          "date": "2026-12-31"
+        },
+        {
           "title": "KRDO13 Investigates: Who’s watching the searches? Inside Colorado Springs police license plate reader oversight",
           "source": "KRDO",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUks2WlFtd0hmMUFfMElMVUd2MHRpdjFBSWdnU1d6aEdaYlR0cDN5UTdsTnR4UDJ6S2IwUV9PZURxQ3lrSG0tRVRib0NJNk16OWlCblA2Q2dMMmhvd1hRSWlJT2NGMGVWcWVTa3ZMVHp3bVNrdy1kS0xQWkVLS01xd2FkV1BkdGJQeVRfNGpyZnlfZUtCMzl4Zlk3ZzY1XzVxZFQtWFNEa0pyUHlkMmt4WExBc0tZNmZnenpzdFo2emtjQnhtWjdVeU0yVTA5Q1UxZno0UGNleGkxN1liX0w1ajdienkyRWZjNG43TG5UTDdWUQ?oc=5",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Fort Collins Seeks Public Input on Parking License Plate Readers",
+          "source": "North Forty News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTXVTNkJBZFF6MldUeUk3c3N6UWR1Mmg5TG5MRHVMVTVpV3FEN1hrdWowQmdhQ2VtbmtiU3pDTVViNjd5czYtcWF5WnlYMDlpMDR1NTFTcnVFMkZLYkV3UnY0akNtUW5UU2pGMTI5a1JQczI1ZGxWTXhfNmZySEk2c0tFTUpfR3EwdGVyQ1BQU01nZVFRRFI2V2V0ZVhNc2pTVkdMLVZmUTR4QQ?oc=5",
           "date": "2026-12-30"
         },
         {
@@ -112,12 +124,6 @@
           "source": "Greeley Tribune",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQm5rSlBDaWowTDE3MHlyYVBpT0ItZy1lSzFuMk9kY1ZJdDFGaE1UY0JPNFZoOTlyaFFPQWVnTVBObS1WMTFSU2lzRHI5cjBYWGxCYURhN0gzamliQTNOOVNxT3pSbmFrbUtCY0o3czdwSHp6MmphRjNJcFBFOUhyV083SFg?oc=5",
           "date": "2026-12-30"
-        },
-        {
-          "title": "Greeley City Council rejects compromise ban on license plate readers",
-          "source": "Greeley Tribune",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS3BUbTNTM2d0NUt3c01qZFBzYVVpemswU2dEWUVldXFlZFFxcDFyQlc5UkhISFUwT29tQ2dEYVU4YV9WLUFpMkp6SVRQcThYVmNaV0tWYzJySHBXRGRPai13M0xwcFBWX1FiMElQalh3OHRnTUhyVjl3eVl0cEh1eFpmSQ?oc=5",
-          "date": "2026-12-23"
         },
         {
           "title": "Boulder’s Flock Cameras Face a Constitutional Test",
@@ -160,18 +166,6 @@
           "source": "9News",
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdUc5NEVwQ3hrenRHb05TQS1UdXdNMi1Gd2pMRFFFb01hUWZITkl5NTY2STNrTXBBZXVEYk5uNllEY1ZMaEgwQ3hTSGE4VmdrZkZXMVNKTy1Tc0MySTZkdVp5emlfY0s0NEszQzFCbjkwcWJyc0tsbXo3eEJBUjdVMk0wRDhJU1lfOUdmVmFKUkJLN29yS2RqRlNRdVFjaXA5S1FkdmtqYVFWZGRKMGdDcWY2UE91ZmhUdGR2MnFYa3VGZjRvTzV6bWx6M25RRngzWjJsbDBrbWlkWFpIMXkyMkpwRjkyZjRTN0JzeVRLQndLRXJ1TzdpN2ktVlNaMmM?oc=5",
           "date": "2026-12-03"
-        },
-        {
-          "title": "Flock cuts 28% of staff as cities drop license plate readers",
-          "source": "9NEWS",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV1pmdDRIcmN4SzNxenRObDRhTVJxX3E0V0xkb1JFdmx6M2lIX0xkbVpQQWNnZkI0akM3RXlEcmlFVVpDTHdWaGNxTHYwMHJleEIzUHI1MUtkWWJfVlJXMmVacG4zVmRFWHFlU1lZZ0ZTaWlwSjBUMXFUNVlieXhnLVpHbTJNdDNyVUxNai1uSlpqQzJCc1lXalFEUW5oUE5sQkktRUVXbmp1Q2gzLVhtWmhuMGl4U1hVbFpSLV84YklzeUlROXRoX1dtd2lvYndIZTFMVXljTHNjZzFVdW9B?oc=5",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Greeley group pushes to ban Flock cameras despite police privacy changes",
-          "source": "Denver7",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ01CaW1EXzdpT2FnbTFOS05uWHhFdjRmY21ybTF2UnVBQUx0QUkxUFRIZ1NuanFIV050RGg4S2V4TUljVE1VZzlqOTl1RXhiU2R6bHI3ODJTeDFTbnVUMnBpQ1dhRnB5TVdxYlo5Nm10SkszUlhPV2NXd280bFZ2ZHVjRUh5TWN5dlhGSGJwS2RMR0t4cmlxWDJTV1J0QUs2M1pydEFENDctbG1wWUJiNnVqZk9GMVZaVE1ZOGliMWJFZlM3TFR0dVdFaUxLeG1WVU9xc05IZTVXZjBaQmY0MUNR?oc=5",
-          "date": "2026-12-01"
         }
       ]
     },
@@ -179,6 +173,54 @@
       "id": "national",
       "label": "Around the Country",
       "items": [
+        {
+          "title": "Flock cameras in Meridian Township? Police would need board approval first under proposal",
+          "source": "WILX",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTWVPWkZZX1pnYWN4STBsMnRiemZOdm95YUs2VWFWZHgxYjB6MnAwU0dyTm1NY3U1bUVPMl9JaDFIM2lWUWdkT3JJTlkydHpBNmwwaHFuR19BbnlaZ25WeWN5cGZXTmRud3NKc3VuYU5sRFdTZjFrYXk0VGc5ODRxeE1jTlliMExnUUlPTEVVSTZXb2l0M2xzY0I5WjlFbWFpZ242cjVSSmhSRGg3S1NTMzB3YXpjbDVWSlHSAc4BQVVfeXFMTlFOSHc2MENzQVVOMFBDdGVQMUlMVDVWMEUzVzJJdExPV3otUFM0TlgwU29IaWZHVVhSNEhTdEowcVh3dFhROWxpT1FGZkxrOHFsODFic3JBTk1wUHBXX3lROVdkUDkwZnMzUnFXdW1BTTh5TmxWU0RQYkZZWDY3WGRrRHZiV2JQUm0xckZsSEljVmRqZFRaNGFuV0RJZGtHWkRKZmxaMXVxd2w5Y0hYX3JiTDNhQjFQeElXblVOVlVPOWFlZmFlSkVaYWxoYnc?oc=5",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "JC Commissioners table discussion on Flock cameras",
+          "source": "highlandsnews.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONEpHcXZKU182akFlMTEyT0RYbHlPNHRyVzkxTmFTRUM2OFM2ZWcwSXgyX0l1MzlsRWZSUlVaZ1JoMHlMRUZrYnBaWGhlNGYwWjNQXzhObHNHV1QtVHpUYVdZMkpSblhzNUFhSHpnT2pYYkhRWEd3NXl3dURCUDc1dWNPZHQtM1NGaGNjNloxQlI3M3M?oc=5",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Thousands of immigration-related searches ran through Reno’s Flock surveillance camera network",
+          "source": "This Is Reno",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDN3FkRHRYNnZUTFBWYThwY1dfUHNBc2tmU0xseFhGZEwwZHNYYllDOURLSU96N0l0dUhmY2ZiOHpnQlREbjZUb0ZiMnpWVGMzR3dxWjlXUUJUNEFPYkR0Tk90aTVIbUhud0lQU0VlT0RGYjdmZTlv?oc=5",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Flock cameras, plus NJ 'driving culture' spark privacy concerns",
+          "source": "Bergen Record",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM3M4QTh4dnMzTnNWdzRjSEtXZ3kxNTFLc3EzMlJ3dk4tV1k4aXRDZWxhQ2FEWXMweUxMQjRYSHI2T1diVUdKWkdCRDBhRDBWYUxlc0ZjN2RTWEhZdkJLZ1JlTnVkNzJta05hczg4TndZNnl0cGJPT1YxQ1VxMzJJVHNsdDM5eEVaRzNsNkk1eTZnUlZa?oc=5",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Flock cameras help Brook Park police arrest Cleveland woman driving stolen SUV",
+          "source": "Cleveland.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeVlVZU5pRFdycEtGUE5EdVU3WTJva1h6bG5fdl84Y2FaVnhWclMyMmJzTDVzSmsyTjVQcDE5U2pLbmdVbjJaRUkzcE1rbG5JLTBYUkdtM3RUYnhOLXQweDk1Tk5BT3AxcDVDNmE2M3IwVjFoMlg3R3JFdHNmSk8xVzVYbS10cDMxUkFWQU9YQW1iQ0xfN2sxYU9PcEVwQTJHakVndWVBSE0tc0g4Y3l4dW00MTBWUGhuUFE1N0hwem1hTURpaWhRcG5n?oc=5",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "St. Lucie County Finds Unpermitted Flock Cameras, Raising Privacy Concerns",
+          "source": "TechRepublic",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONGo1dFpPbnlqT0kzT0pxRlVld0pHYXVYeHJPQ2RCY1lMRElyQlJPMnBZcjBiZC1jbWI0czA5Q1dmYU5KNVNCWi1Sb2dIMmViZzVLdWRrLXhLU2cyOGR3OGpkcUNYc29SQXg0SlVLXzRYU3YzdkVGeVFDOGVRbXYtYjl1TjdCdDhYamtLVXdEaE1uajA?oc=5",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Read your city’s statement on data centers and Flock cameras entering 2027",
+          "source": "KESQ",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTmhyODNTd1pBX21iaWRrdm1WY0xqY29DOVNxSExSSXBzUkhSNjUzQzVfVVMyLVVSZ2hnZ3R3WTJfVkFLeXl2Z0k5T0x1Wms4VmZ5bEd2OWxVWUd5TnZWTlc5UGtaNkFQOFg5bUhyd1dKSjdQbmdLUU0wWk5ubjZmeE5KU2RjQk41OHNGRlZiMERMY05UYWIzSHhvdENZZjJSc19hajhpVk4weG8?oc=5",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Letter to the Editor: Laredo’s ban on ALPR use is a welcome move",
+          "source": "The Newton Beacon",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdklmOFdhSGoxNEQ5a0pJQW9wYTB4WHE4NENfekhYRWszVmhVNTNUcDB1RlJsUmdCenVBdWRvWU5xSzdYVXhjQzRhRExSQjZ0eUhuUXg4X21sUVFzNUpqcktuUjlscXZLYUtMSGwzRFQxYmZTREp5bXJTNGpvSm5nR0JsOGNnakh5MzliMmo4dTgyQWNicktj0gGXAUFVX3lxTE12SWY4V2FIajE0RDlrSklBb3BhMHhYcTg0Q196SFhFazNWaFU1M1RwMHVGUmxSZ0J6dUF1ZG9ZTnFLN1hVeGNDNGFETFJCNnR5SG5ReDhfbWxRUXM1SmpyS25SOWxxdkthS0xIbDNEVDFiZlNESnltclM0am9KbmdHQmw4Y2dqSHkzOWIyajh1ODJBY2JyS2M?oc=5",
+          "date": "2026-12-31"
+        },
         {
           "title": "‘This is not what I signed up for’: Flock cameras raise privacy concerns across West Virginia",
           "source": "West Virginia Watch",
@@ -192,82 +234,34 @@
           "date": "2026-12-30"
         },
         {
+          "title": "Flock announces security changes after dozens of reports of law enforcement abuse and public backlash",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnN0UGQ1dXZYdng3WWlya25qdWVCRGk0ZWNBcEFkbVp6ZEY3Z214U0pyZVRsRU9KM0FHU2NYV2ZCNnhXNXpMSnZkTndKbjZqUy1aZ2dJMkZza240SjlIRHE4d0dHZW9zV3daNWJveDRoZlpwU0IzT3NrNWp6d21BTU9PSzhCNnJuM2Fnd2RSZUdWempCTlcwWHlUQWFNai1H0gGmAUFVX3lxTE9SR1FwSjJzTEFHdVdMdzQyRlV1SkZDWVBSMHAxLUVEcTJuRWRQY250LV9HR3RtOHAwMElQbHBVTXhCcVh1d1l1SkxNcEZTcnQ0cGw1aVJqT3NQSW8tU0RVS3JPbmNzYktDMDcyaWJXWmpwOF9GQmRuTXdndnRRWTNuTHEzNC1LRkJNWEE5WElzVlBWN25fSDZmOVJVcmFhbzZsb1ROeWc?oc=5",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Indiana bill would set rules for license plate readers",
+          "source": "WPTA | 21Alive | Fort Wayne, IN",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUVqSEdSMjlqS1g4cVRmRE53Ti1RbWNrVmR5cmxUYmdVWEMydDl5dEdvb0NhOFNEcW5FS0x2VGc2OHJiNDhDdGN6Q3E5aVFhNEdvQTZHZENBSE8wSl9FT2F0UURGQnBiNzc4Vjg3am9HbTBYcDJncEdiRFNRTDZfbk5KR2Z2NjZSeVdZeDVqeW15aktn?oc=5",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Flock cameras shut off in Cleveland, Axon equipment being installed, police say",
+          "source": "FOX 8 News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS2FoaFgwSzZjNXNDNGFFd05JRTZoamN0cktCSzBRTU1sbkhIRnN3UlhpNDBIRHVfR0pTMktmcUtQX21xMlRYV0h2TVVjdHVLdGlWblprQmVCYWd1bmdFMmtvbWE0aTY0aEY2dFkxZVJkaU8tbVBseGVuN0RCTWVYd05aTEJjRHd4RUpGY0ROOGdMOEhOOGw4bV85ZWJkTzQtSHfSAacBQVVfeXFMTXBVMU41YVpvQ0RYc25KbGx3VkdaVW9SX2M1bmc5SmEzSmJYOEV4WnN4cGJHMnFXc2Y4V014SG01dEt2UDRjd0tkdWRIaXVrcGlqdzRLODVST0NyV3gxTVpfWG1Xc0hiRkJVakNYRmVZbDBhOFNPMHZqNUpJSUN3a1BZb2xlcWZaOXlhbmhJYTBpeUlmeUxPU3paUTBrV2ZtT1laZk05Mnc?oc=5",
+          "date": "2026-12-30"
+        },
+        {
           "title": "Catching up: In one year, Flock cameras went from ubiquitous to unwanted",
           "source": "The Richmonder",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbE1yTWlPLTROeE40MHNMUWF3bGJpLW9GMnJWMW4xOXlwTlc3TmhyajBqUHMya2NRaUxTZ19mVmJ1QlFQeU1ZbGJIckhOeHBCbkIzRjVQa1RuTzM0QXlsSElIdUxBeTNNdnZGcUEzU2gzSmFpQTNPN0xnRG5pU2FzaWcxQU5jem5HQ2h0VjVNTW1aUWEyb1VoR2pub0FiSFE?oc=5",
           "date": "2026-12-30"
         },
         {
-          "title": "Schatz demands answers from Motorola over growing network of police cameras, license plate readers",
-          "source": "Maui Now",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOREJubEE3dC15X2FqMTZUTWhZSGxOenFHMzRUdEFXQnU4TXBpSHN5eEU4Z1BnOFYxUE9PR2k5OEpNQWxXZ3R4MW5KbFJJelhtekpodWdFeExVbWx3SlVFLXY4eFBZM0FQeGJjZVFmQ2RSMjNvRUVHbk5UdjdVb1k4U2hOeXZlbXpiS0c0TnpHTms5b00xR3A5ZUpNYXY5QXNmSnptTnM3R0dvM21ZMUY1RXlXaFNxMFpHNmJCY0pBbGFMNjBSX011Rw?oc=5",
-          "date": "2026-12-30"
-        },
-        {
           "title": "Flock cameras help Westlake police track down package thieves",
           "source": "Cleveland 19 News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZmRGM29OdGhRZGNJaFZtcG9qUmZzTFdYSUV3SlZHZ2pVQm5FN0lYR2JOeVV6YW0tbnBZWThiTEpQVVNfOFBkVjl3bnlMMk4yOGh1ZmdmMXVXRzNkdHNMN2VaR0RRZlFHOW9PMEkwTHhmTnh2YTVTcnk2N21qV2ZlNWNmUW94S2hJQkxaWklxUDZfZXRVcTh0Y0VZWC12cmhxeVdB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZmRGM29OdGhRZGNJaFZtcG9qUmZzTFdYSUV3SlZHZ2pVQm5FN0lYR2JOeVV6YW0tbnBZWThiTEpQVVNfOFBkVjl3bnlMMk4yOGh1ZmdmMXVXRzNkdHNMN2VaR0RRZlFHOW9PMEkwTHhmTnh2YTVTcnk2N21qV2ZlNWNmUW94S2hJQkxaWklxUDZfZXRVcTh0Y0VZWC12cmhxeVdB0gG3AUFVX3lxTFA5M0tkYkJ5Q0FrRFNXLWFEZWVRajU2RHBtdktnTjJIclpjdlBKeFc3N3plNjZkeV9NdGhNd3FQOEthT2g4YnV2RU9YTDdxbGFncTNxTlBvdWJsSkpSajZoQ3I2MEVsWE5tdGRQVHllVktTOFd5TU56S09yREZvQllra0xVY25jeUtsY1NMZmFuaFJnQjVaUUdMcHNSVUMxeEpBV2J4ZDZwNl9mcC0zMmY4RkttX3JXZw?oc=5",
           "date": "2026-12-30"
-        },
-        {
-          "title": "Flock cameras, River Trail deaths among Mid-Michigan’s biggest stories of 2026",
-          "source": "WILX",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXN1bFNacTRna0tfSXlFQ0FoNGdJbWJXMWthM3VJaW9FRXNMZmlxOVFtdlU3NzJnZEhJYVhvQlNJb2FTWkNfdkh0TldmSW5mVUZvOHliaDdrbzRzODlNNDBibmwwNy1LNEJ3SGNKVG8xQmhubXJyYklXWEdfR05qa0x1RlBOcHpIMnJJT2dlYXlGLUlsWG1Xd21MY256akZWVkFGQXNPbGZDZ9IBvgFBVV95cUxPcVNkTVotcjloUDUtS1RvejlBZTRYazdZQmhDeUtmNlJMSVlrOE04SWxSRGlIRHNaaF95TFFIRmQ5ZXlSci1jN3pJUk1nd2JCT3ptZVF3NlFXbGt3VkYwSlM3YmRIVkxXMzJNRnEtbFB0UUQ4WS1vT2h6Tjk0RXk5NC1mNnlNeE9Db01WbjA4Q3ZRTWxwNzY3eGJWZzZxUnYzd0xhd2w4THN2RTNBa2dvOXRnTXhGYW9xMUZDa0hR?oc=5",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Lansing police officers can't fulfill their oaths without Flock cameras | Opinion",
-          "source": "Lansing State Journal",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeFJjSi1renZObUdORXkxTlY1M0NZZmFmdnB1OWJkTk5DWGZQOHRLQjd2UDVoRTdMTzBST2EtR3BkTTNURF9mY2JCeG9sR2ExMGd5cXNtUS0tangteHdyYlN5d3N0TElsZTdfT1JiY3VsbWxTRC00VmIwZG4xZDNYX3YyazdVY3dmV0UwTmJaME16S2wwYXNFX0Y5S2F5TDdJRDNZbGRJbi1Zd2dWN2ZYczV5aHRRWmJ2aGpUZVhhVDd1T0tjMzlTbkNuVVFOTEk3bTVvUmFwTGxGSFkwbWs1cEU1MkNTYXdNbmRXbFlVWWZ6YXp0eHpIXw?oc=5",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "2 former Milton officers accused of misusing Flock cameras granted $10K bond each",
-          "source": "WSB-TV",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRnQ2ZzRNWVh1TFVXdFlXanZEUk4xRndBNkJGbkFzVGZwTmx3RVVsY3NENm1wOEgwMzhOM0N2MGZoUl9Ob1B1bndGSXNXZ0w1YU9CdmItR0NQTkZ1WW9DSW9rck9EMW1Qb0lTOGpVZzVDTDlELU10ekpWUUdXQ1BSUGNGTDNLVkZWRVhTVWhIZ2hGdDZzOXlhcmpnLTNNWVFQSllBSHV3UDVXT2EyejdtVnE1LXVwZXBjR0pNNzA2VE55enYwamJwTHFvQXl2aUFrWkdZSdIB6AFBVV95cUxNY0JhX3NHRllMMWhGOUtSUDdkT2E0SEFOcDQ3RmY2Y3gxRmpYcVkxRnNQblNWUWsxYlZXUUlfN0JMN1h3blhBRlBabGNxQ3VJcUMyUHg1aHdJNUZyYWxabDNKc0paaW9vNWZWd3YzRXFoNnI3VW5MaDktd2NoMnNydk5DX1FlZGxiTklteWdwLUF3ZnBxNEVraTFZdXBhY25UUEhOdXdnS19OR1Bmek9YNkJTdWRVQVBfd2tkU3dOYUVEQnNyTVptbnZaM1JNdE5JZ2JzTVBuY1JJNS1RZjJlRUhaVTVyTlFN?oc=5",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Time to 'deflock' St. Johns County of license plate readers | Opinion",
-          "source": "Bradenton Herald",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42U2VwUWxPeG9xa2RoeU1yRUY4YmtuVDNMSEs2NlI4QUJfRVMyNWdna1E2bWFMQnYyMXN6NGVkMk9vUDdXR2pMb2FybHc3VHpkT2hZY2R4SHJGS3FGQlBXTnd4VURpSG1QV1JfMzdMT0pNbkFC?oc=5",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Data centers, Flock cameras drew strong opposition in Will County in 2026",
-          "source": "Shaw Local",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQV9ZcGdXb3RwTHpaaEF0eFp4bTZhZ09fSTZCbTBUZ2JoM3A1WlBKUTlkNzVTU3BJanRFdEVsNzZkdGtnYnZrdDkzbTdjaGJVQm81ODNVMzdiaFlkaTlDaVkwS2RtYXRPYUpWcktPNE1VQmxudDVDLVphSndnZUdTMkg5QVZhVmtDMnZUZ2ptSXpYSkdlX3BUSGZsbXhtV0h0SG1NbnBlMWhHR083Nzg0LW9OdUpldEFIRC1HWGRUZ3poVHlzUWhicWRZREV3eHhKQ2ppbkFScm9lVmhmRUpqRlRwLUpMakg5?oc=5",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Herndon's New Council Could Change Course On Flock Cameras",
-          "source": "Patch",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObTFON2d1czh5NDhxUVkxU0Z6UWNxdUZOcFByR0pHNlBZcmQ1aG1YYlhyU3BENGF1TElZb0dRS2xRNmp0Q1kzeGQ3RnhUNjFuOGV0TkVjeWlJUzRRanFXNWZiQlpMQWxxUmhiZTVKTDVyYmR2bkJlcm15UFRvc3pFTllsM05RbkNwYkdYdU1OMTBEd3PSAagBQVVfeXFMT3FlVWd3RlZLVkh6X19lb3A2bjMwYnUtaG05UHh6MjUwMkZLaC1GU3dmMW1UZWNSMk1qRWpmZG90c1dNdTI1QkVla2t2WnlBLV8zdC1JdFBpOGVPeVZXSUV2dGFRQ2VoZDg4a2JxeE95ZnNlYkRwMFhRWEhfREVSRENzbjAxWVhuc1Rwel9YSU1yY1VtRUhxX2hXWnhYd2lSZWszbVZTMkI4?oc=5",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Co-living bans, license plate readers and a derelict hotel — Here are the 2026 stories you may have missed in Shawnee and Lenexa",
-          "source": "Johnson County Post",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOFdkNzFLOEJQd3ZOal9uNi1YYmJNbDV4Q3NWYTVnUWFJSFZkajFycklKclJUaGE4LWROdXc2ck02NVJaOUNxQjQzajd3M0k3S2xsclg4al82RUJpUGNSTWN4YlkwTUJqamJ0MmUzdklnS3dWUXBpN0dTNEVwdlAyampLdVI?oc=5",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Indiana bill would set rules for license plate readers",
-          "source": "WPTA | 21Alive | Fort Wayne, IN",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa2RNS2pIWmNyRy1NSTBhbm9NUUQwZ1hFdHc0WkZnWnUxd05STk1VNFd5VWo4TldpcGtiVmIweGR5TFJKd0xEdENlWC0zUDZNTDNoLXV1el90ZXY3QmVOZ25WN1VxcDJsZ2ZjZ3ZoeG04LTNqeGNTMXVPZ1pCT01SLV9YbTZmamNnOEVpRDhrUmtyWFRZeTd6VGdOcHg?oc=5",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Flock Safety will purge older audit logs. Are Houston-area police saving them?",
-          "source": "Click2Houston",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVkNTdnBNMEd6TkNtODhpVUpSMWJRSHlIbFp5WWt5NGV5eHIwbmF2WGJ5QU9uanI5YXJNUUg1QnB4U2ZHMnBjS0ZNM3JQR3VaaDRYblFlN3VlVGFvb0VtU040UHlFMWc2VC1BdnoxTWFWQkRxeTVRbmIyRkIyc1hJeVp5Y2EyYm9iWHdhNDg0WHMzMjFBODNQR0IwQkJmT2hSOUpzT3FPdHU3ZWdWUDUxQzZLTWYybm10MlBqM3Fld3N4UzdtQ1N1cw?oc=5",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "Northeast Wisconsin leaders grapple over Flock cameras, data centers | Year in Review",
-          "source": "WLUK",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaXoxOU5uV1RNdGJVbmlKY0RzOERUM2otNlhDS3QxaVNKa1l1bUFzYmR5dWlLcURpLTU1Um4zS2xfalVkR1pNZ3BpblJOM3dreEhfeE0wM1FpUnNvZFRRVjdla29mSGlEZnNEQXN4RW1aWTlGUG80R3NEcDNrTjB0emU4bGtTdGstUldqd3R2SWhNQktCOTByUXpPbkx4ODE5dlFtTzVPT1Z5QldWUVZMcGRhWDZSbE9heWtFU1QycE1qQy1EZzMxWG11TktYTHlRc3NUUzlyQV9tUmJBeE5ISno1a2JkT2R6aUhwUGV0bWNQb2s3SXA2ZnVUdlVhNTJsMWQyMDNNLTVTX3pvei1j?oc=5",
-          "date": "2026-12-29"
         }
       ]
     }
